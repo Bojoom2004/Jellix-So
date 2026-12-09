@@ -1,0 +1,38 @@
+[19872] === jellix emulator start ===
+[19889] argv[0]=/mnt/card/jellix/emulator.app
+[19901] argv[1]=--core
+[19913] argv[2]=/mnt/card/jellix/cores/nes.so
+[19931] argv[3]=--rom
+[19937] argv[4]=/mnt/card/game/nes/A/Abadox - The Deadly Inner War (USA).nes
+[20429] applib_init 1
+[20436] window 78
+[20447] clk set rc 0
+[20469] screen up
+[20476] /mnt/card/game/nes/A/Abadox - The Deadly Inner War (USA).nes
+[20543] rom bytes 262160
+[20563] dlopen /mnt/card/jellix/cores/nes.so -> 0x8041ca40
+[20569] dlsym get_api 1363167412
+[20576] api ptr 1363167880
+[20597] core NES 256x240 fps=60 mem=146312
+[20606] mem malloc 1753837664
+[20614] init rc 0
+[20621] load rc 0
+[20720] audio open rc 0
+[20726] timer 2
+[20732] running
+[20739] message loop
+[20772] first frame drawn
+[21905] key 0x400 type 0x20000000
+[22045] key 0x400 type 0x4000000
+[25795] frames total 147
+[30795] frames total 289
+[30874] key 0x8 type 0x20000000
+[30934] key 0x8 type 0x4000000
+[32184] key 0x8 type 0x20000000
+[32244] key 0x8 type 0x4000000
+[33088] msg 1011
+[35795] frames total 425
+[45816] frames total 639
+[46263] MSG_APP_QUIT
+[46270] loop ended
+[46304] === jellix emulator end ===

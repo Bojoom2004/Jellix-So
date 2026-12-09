@@ -1,0 +1,1572 @@
+[3691] === jellix launcher start ===
+[3691] argv[0]=/mnt/diska/apps/launcher/launcher.app
+[4149] applib_init 1
+[4149] window 52
+[4220] message loop
+[4220] key val=0x0 type=0x0
+[4277] msg 1005
+[4680] ready after 274 ms res=1
+[4687] emulator found
+[4695] Jellix launcher 1.6 build Dec  9 2026 11:04:52
+[4702] root /mnt/card
+[4712] zapps /mnt/card/zapps_CD3676_xy_emu_nor_card
+[4721] stock emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[4730] settings lang=ru theme=Jellix thumb=1 tile_fav=1 tile_rec=1 tile_cont=1 sort=asc fav_first=0 hide_ext=1 verbose=1
+[4740] themes=6 systems=8 favorites=0 recent=0 tiles=9 apps=5 fonts=1
+[4751] sys gba exts=gba dir=/mnt/card/game/gba app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libg1+.so
+[4764] sys gb exts=gb,gbc,gb1 dir=/mnt/card/game/gb app=/mnt/card/jellix/emulator.app lib=jellix/cores/gb.so -> 
+[4782] sys nes exts=nes dir=/mnt/card/game/nes app=/mnt/card/jellix/emulator.app lib=jellix/cores/nes.so -> 
+[4794] sys sfc exts=sfc,smc dir=/mnt/card/game/sfc app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsfc+.so
+[4806] sys md exts=md,smd,gen dir=/mnt/card/game/md app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libm1+.so
+[4817] sys cp1 exts=cp1 dir=/mnt/card/game/cp1 app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsg1+.so
+[4828] sys ps exts=ps dir=/mnt/card/game/ps app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libp1.so
+[4843] sys chip8 exts=ch8,c8 dir=/mnt/card/game/chip8 app=/mnt/card/jellix/emulator.app lib=jellix/cores/chip8.so -> 
+[4927] cpu profile 1 (18..24) rc=0
+[4937] raw keys 1 rc=1
+[4947] screensaver 0 min -> 0
+[4954] auto standby 0 min -> 0
+[4963] main_disk (0=none 2=card) 2
+[5065] redraw 95 ms
+[5096] key wizard: start
+[5103] first run: key wizard
+[5146] redraw 36 ms
+[6231] key val=0x10 type=0x20000000
+[6238] wizard UP = 0x10
+[6278] redraw 33 ms
+[6288] key val=0x10 type=0x4000000
+[6328] redraw 33 ms
+[6950] key val=0x20 type=0x20000000
+[6957] wizard DOWN = 0x20
+[6997] redraw 33 ms
+[7008] key val=0x20 type=0x4000000
+[7048] redraw 33 ms
+[7790] key val=0x40 type=0x20000000
+[7797] wizard LEFT = 0x40
+[7837] redraw 33 ms
+[7848] key val=0x40 type=0x4000000
+[7888] redraw 33 ms
+[8450] key val=0x80 type=0x20000000
+[8457] wizard: RETURN once (press again to exit)
+[8497] redraw 33 ms
+[8538] redraw 34 ms
+[8548] key val=0x80 type=0x4000000
+[8588] redraw 33 ms
+[10070] key val=0x80 type=0x20000000
+[10077] key wizard: cancelled
+[10122] redraw 38 ms
+[10138] key val=0x80 type=0x4000000
+[10183] redraw 38 ms
+[11400] key val=0x80 type=0x20000000
+[11498] key val=0x80 type=0x4000000
+[11543] redraw 38 ms
+[11902] key val=0x80 type=0x20000000
+[11948] key val=0x80 type=0x4000000
+[11992] redraw 37 ms
+[12403] key val=0x20 type=0x20000000
+[12448] redraw 38 ms
+[12458] key val=0x20 type=0x4000000
+[12841] key val=0x20 type=0x20000000
+[12886] redraw 38 ms
+[12898] key val=0x20 type=0x4000000
+[13278] key val=0x80 type=0x20000000
+[13318] key val=0x80 type=0x4000000
+[13363] redraw 38 ms
+[13716] key val=0x10 type=0x20000000
+[13761] redraw 38 ms
+[13778] key val=0x10 type=0x4000000
+[14218] key val=0x40 type=0x20000000
+[14258] key val=0x40 type=0x4000000
+[14700] key val=0x80 type=0x20000000
+[14798] key val=0x80 type=0x4000000
+[14843] redraw 38 ms
+[15138] key val=0x80 type=0x20000000
+[15178] key val=0x80 type=0x4000000
+[15222] redraw 37 ms
+[15340] key val=0x80 type=0x20000000
+[15398] key val=0x80 type=0x4000000
+[15442] redraw 37 ms
+[15540] key val=0x20 type=0x20000000
+[15585] redraw 38 ms
+[15598] key val=0x20 type=0x4000000
+[15978] key val=0x20 type=0x20000000
+[16023] redraw 38 ms
+[16038] key val=0x20 type=0x4000000
+[16180] key val=0x10 type=0x20000000
+[16225] redraw 38 ms
+[16238] key val=0x10 type=0x4000000
+[16380] key val=0x10 type=0x20000000
+[16468] key val=0x10 type=0x4000000
+[17460] key val=0x20 type=0x20000000
+[17548] key val=0x20 type=0x4000000
+[17940] key val=0x400 type=0x20000000
+[18038] key val=0x400 type=0x4000000
+[19200] key val=0x200 type=0x20000000
+[19258] key val=0x200 type=0x4000000
+[22322] key val=0x200 type=0x20000000
+[22369] key val=0x200 type=0x4000000
+[23101] key val=0x100 type=0x20000000
+[23199] key val=0x100 type=0x4000000
+[23651] key val=0x200 type=0x20000000
+[23699] key val=0x200 type=0x4000000
+[24131] key val=0x200 type=0x20000000
+[24229] key val=0x200 type=0x4000000
+[24671] key val=0x200 type=0x20000000
+[24769] key val=0x200 type=0x4000000
+[25173] key val=0x200 type=0x20000000
+[25219] key val=0x200 type=0x4000000
+[25661] key val=0x200 type=0x20000000
+[25749] key val=0x200 type=0x4000000
+[26163] key val=0x200 type=0x20000000
+[26209] key val=0x200 type=0x4000000
+[26600] key val=0x200 type=0x20000000
+[26649] key val=0x200 type=0x4000000
+[28822] key val=0x400 type=0x20000000
+[28829] open tile Настройки
+[28900] key val=0x400 type=0x4000000
+[30780] key val=0x0 type=0x0
+[31284] key val=0x20 type=0x20000000
+[31351] key val=0x20 type=0x4000000
+[31883] key val=0x20 type=0x20000000
+[31981] key val=0x20 type=0x4000000
+[32363] key val=0x20 type=0x20000000
+[32431] key val=0x20 type=0x4000000
+[32821] key val=0x0 type=0x0
+[33323] key val=0x20 type=0x20000000
+[33391] key val=0x20 type=0x4000000
+[34173] key val=0x20 type=0x20000000
+[34241] key val=0x20 type=0x4000000
+[34893] key val=0x20 type=0x20000000
+[34961] key val=0x20 type=0x4000000
+[35553] key val=0x20 type=0x20000000
+[35621] key val=0x20 type=0x4000000
+[36153] key val=0x20 type=0x20000000
+[36221] key val=0x20 type=0x4000000
+[36993] key val=0x20 type=0x20000000
+[37061] key val=0x20 type=0x4000000
+[37773] key val=0x20 type=0x20000000
+[37841] key val=0x20 type=0x4000000
+[38613] key val=0x20 type=0x20000000
+[38681] key val=0x20 type=0x4000000
+[39213] key val=0x20 type=0x20000000
+[39281] key val=0x20 type=0x4000000
+[39971] key val=0x0 type=0x0
+[40713] key val=0x20 type=0x20000000
+[40781] key val=0x20 type=0x4000000
+[41733] key val=0x20 type=0x20000000
+[41801] key val=0x20 type=0x4000000
+[42753] key val=0x20 type=0x20000000
+[42821] key val=0x20 type=0x4000000
+[43843] key val=0x20 type=0x20000000
+[43911] key val=0x20 type=0x4000000
+[45141] key val=0x0 type=0x0
+[45801] key val=0x0 type=0x0
+[46365] key val=0x20 type=0x20000000
+[46432] key val=0x20 type=0x4000000
+[47384] key val=0x20 type=0x20000000
+[47452] key val=0x20 type=0x4000000
+[48164] key val=0x20 type=0x20000000
+[48262] key val=0x20 type=0x4000000
+[48764] key val=0x20 type=0x20000000
+[48862] key val=0x20 type=0x4000000
+[50144] key val=0x400 type=0x20000000
+[50151] key wizard: start
+[50192] key val=0x400 type=0x4000000
+[51344] key val=0x10 type=0x20000000
+[51351] wizard UP = 0x10
+[51392] key val=0x10 type=0x4000000
+[52064] key val=0x20 type=0x20000000
+[52071] wizard DOWN = 0x20
+[52112] key val=0x20 type=0x4000000
+[52784] key val=0x40 type=0x20000000
+[52791] wizard LEFT = 0x40
+[52832] key val=0x40 type=0x4000000
+[53504] key val=0x80 type=0x20000000
+[53511] wizard: RETURN once (press again to exit)
+[53552] key val=0x80 type=0x4000000
+[60572] key val=0x0 type=0x0
+[63596] key val=0x80 type=0x20000000
+[63603] key wizard: cancelled
+[63653] key val=0x80 type=0x4000000
+[65695] key val=0x400 type=0x20000000
+[65702] open tile Настройки
+[65773] key val=0x400 type=0x4000000
+[66573] key val=0x0 type=0x0
+[66835] key val=0x20 type=0x20000000
+[66903] key val=0x20 type=0x4000000
+[67273] key val=0x20 type=0x20000000
+[67343] key val=0x20 type=0x4000000
+[67475] key val=0x20 type=0x20000000
+[67543] key val=0x20 type=0x4000000
+[67675] key val=0x20 type=0x20000000
+[67743] key val=0x20 type=0x4000000
+[68215] key val=0x20 type=0x20000000
+[68313] key val=0x20 type=0x4000000
+[68717] key val=0x20 type=0x20000000
+[68783] key val=0x20 type=0x4000000
+[69186] key val=0x20 type=0x20000000
+[69253] key val=0x20 type=0x4000000
+[69656] key val=0x20 type=0x20000000
+[69723] key val=0x20 type=0x4000000
+[70093] key val=0x20 type=0x20000000
+[70163] key val=0x20 type=0x4000000
+[70695] key val=0x20 type=0x20000000
+[70763] key val=0x20 type=0x4000000
+[71235] key val=0x20 type=0x20000000
+[71303] key val=0x20 type=0x4000000
+[71715] key val=0x20 type=0x20000000
+[71783] key val=0x20 type=0x4000000
+[75103] screensaver 1 min -> 0
+[76593] screensaver 0 min -> 0
+[86506] open tile Настройки
+[92576] open tile Настройки
+[99644] cpu profile 2 (27..27) rc=0
+[101708] cpu profile 1 (18..24) rc=0
+[106944] cpu profile 2 (27..27) rc=0
+[112408] cpu profile 2 (27..27) rc=0
+[114682] raw keys 0 rc=1
+[119774] key wizard: start
+[120674] wizard UP = 0x10
+[121175] wizard DOWN = 0x20
+[121724] wizard LEFT = 0x100
+[122264] wizard RIGHT = 0x200
+[123442] wizard A = 0x400
+[124364] wizard B = 0x800
+[125384] wizard X = 0x2000
+[126164] wizard Y = 0x1000
+[127604] wizard dup 0x100 held by LEFT (want L1)
+[136809] wizard step skipped by A hold:  L1
+[138483] wizard dup 0x200 held by RIGHT (want R1)
+[140391] wizard step skipped by A hold:  R1
+[141613] wizard START = 0x8
+[142273] wizard SELECT = 0x4
+[145394] wizard R2 = 0x1
+[146053] wizard L2 = 0x2
+[146081] keymap saved
+[146151] volume down failed: /dev/ada unavailable
+[148154] volume down failed: /dev/ada unavailable
+[148934] volume up failed: /dev/ada unavailable
+[150974] volume down failed: /dev/ada unavailable
+[151643] volume up failed: /dev/ada unavailable
+[155774] open tile Настройки
+[185770] backlight 4 -> 0
+[185794] brightness set 4
+[186240] backlight 5 -> 0
+[186264] brightness set 5
+[186670] backlight 5 -> 0
+[186694] brightness set 5
+[186880] backlight 5 -> 0
+[186904] brightness set 5
+[187140] backlight 5 -> 0
+[187164] brightness set 5
+[187640] backlight 4 -> 0
+[187664] brightness set 4
+[188080] backlight 3 -> 0
+[188104] brightness set 3
+[188280] backlight 2 -> 0
+[188304] brightness set 2
+[188420] backlight 1 -> 0
+[188444] brightness set 1
+[188860] backlight 1 -> 0
+[188884] brightness set 1
+[189060] backlight 1 -> 0
+[189084] brightness set 1
+[189320] backlight 1 -> 0
+[189344] brightness set 1
+[189790] backlight 2 -> 0
+[189813] brightness set 2
+[190329] backlight 3 -> 0
+[190353] brightness set 3
+[191049] backlight 2 -> 0
+[191073] brightness set 2
+[192249] backlight 2 -> 0
+[192256] volume 6 -> -1
+[192280] volume set 6
+[192749] backlight 2 -> 0
+[192756] volume 7 -> -1
+[192780] volume set 7
+[193189] backlight 2 -> 0
+[193196] volume 8 -> -1
+[193220] volume set 8
+[193669] backlight 2 -> 0
+[193676] volume 7 -> -1
+[193700] volume set 7
+[194109] backlight 2 -> 0
+[194116] volume 6 -> -1
+[194140] volume set 6
+[194309] backlight 2 -> 0
+[194316] volume 5 -> -1
+[194340] volume set 5
+[194449] backlight 2 -> 0
+[194456] volume 4 -> -1
+[194480] volume set 4
+[194889] backlight 2 -> 0
+[194896] volume 3 -> -1
+[194920] volume set 3
+[200351] open tile NES
+[203528] launch rom /mnt/card/game/nes/A/Abadox - The Deadly Inner War (USA).nes
+[203535]   emulator /mnt/card/jellix/emulator.app
+[203541]   system nes
+[203548] launch: /mnt/card/jellix/emulator.app --core /mnt/card/jellix/cores/nes.so --rom "/mnt/card/game/nes/A/Abadox - The Deadly Inner War (USA).nes"
+[203592] sync send=1 reply=1
+[203629] screensaver 0 min -> 0
+[203643] auto standby 0 min -> 0
+[225019] msg 1002
+[3690] === jellix launcher start ===
+[3690] argv[0]=/mnt/diska/apps/launcher/launcher.app
+[4148] applib_init 1
+[4148] window 52
+[4219] message loop
+[4219] key val=0x0 type=0x0
+[4276] msg 1005
+[4718] ready after 274 ms res=1
+[4728] emulator found
+[4737] Jellix launcher 1.6 build Dec  9 2026 11:04:52
+[4746] root /mnt/card
+[4755] zapps /mnt/card/zapps_CD3676_xy_emu_nor_card
+[4765] stock emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[4775] settings lang=ru theme=Jellix thumb=1 tile_fav=1 tile_rec=1 tile_cont=1 sort=asc fav_first=0 hide_ext=1 verbose=1
+[4784] themes=6 systems=8 favorites=0 recent=1 tiles=10 apps=5 fonts=1
+[4795] sys gba exts=gba dir=/mnt/card/game/gba app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libg1+.so
+[4809] sys gb exts=gb,gbc,gb1 dir=/mnt/card/game/gb app=/mnt/card/jellix/emulator.app lib=jellix/cores/gb.so -> 
+[4827] sys nes exts=nes dir=/mnt/card/game/nes app=/mnt/card/jellix/emulator.app lib=jellix/cores/nes.so -> 
+[4838] sys sfc exts=sfc,smc dir=/mnt/card/game/sfc app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsfc+.so
+[4853] sys md exts=md,smd,gen dir=/mnt/card/game/md app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libm1+.so
+[4865] sys cp1 exts=cp1 dir=/mnt/card/game/cp1 app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsg1+.so
+[4877] sys ps exts=ps dir=/mnt/card/game/ps app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libp1.so
+[4891] sys chip8 exts=ch8,c8 dir=/mnt/card/game/chip8 app=/mnt/card/jellix/emulator.app lib=jellix/cores/chip8.so -> 
+[4905] backlight 2 -> 0
+[4915] volume 3 -> -1
+[4925] cpu profile 2 (27..27) rc=0
+[4935] raw keys 0 rc=1
+[4945] screensaver 0 min -> 0
+[4952] auto standby 0 min -> 0
+[4960] main_disk (0=none 2=card) 2
+[5053] redraw 86 ms
+[5687] key val=0x200 type=0x20000000
+[5727] redraw 33 ms
+[5785] key val=0x200 type=0x4000000
+[6527] key val=0x200 type=0x20000000
+[6567] redraw 33 ms
+[6625] key val=0x200 type=0x4000000
+[7007] key val=0x200 type=0x20000000
+[7047] redraw 33 ms
+[7055] key val=0x200 type=0x4000000
+[7547] key val=0x200 type=0x20000000
+[7587] redraw 33 ms
+[7595] key val=0x200 type=0x4000000
+[8327] key val=0x400 type=0x20000000
+[8334] open tile NES
+[8421] redraw 41 ms
+[8435] key val=0x400 type=0x4000000
+[9047] key val=0x20 type=0x20000000
+[9091] redraw 37 ms
+[9105] key val=0x20 type=0x4000000
+[9887] key val=0x10 type=0x20000000
+[9931] redraw 37 ms
+[9985] key val=0x10 type=0x4000000
+[10357] key val=0x400 type=0x20000000
+[10443] redraw 39 ms
+[10455] key val=0x400 type=0x4000000
+[11617] key val=0x800 type=0x20000000
+[11702] redraw 37 ms
+[11715] key val=0x800 type=0x4000000
+[12217] key val=0x20 type=0x20000000
+[12261] redraw 37 ms
+[12275] key val=0x20 type=0x4000000
+[12687] key val=0x400 type=0x20000000
+[12773] redraw 41 ms
+[12785] key val=0x400 type=0x4000000
+[13347] key val=0x10 type=0x20000000
+[13421] redraw 67 ms
+[13505] key val=0x10 type=0x4000000
+[14127] key val=0x800 type=0x20000000
+[14175] redraw 41 ms
+[14185] key val=0x800 type=0x4000000
+[14667] key val=0x20 type=0x20000000
+[14752] redraw 78 ms
+[14765] key val=0x20 type=0x4000000
+[15105] key val=0x20 type=0x20000000
+[15189] redraw 77 ms
+[15205] key val=0x20 type=0x4000000
+[15307] key val=0x20 type=0x20000000
+[15392] redraw 78 ms
+[15405] key val=0x20 type=0x4000000
+[15447] key val=0x20 type=0x20000000
+[15532] redraw 78 ms
+[15545] key val=0x20 type=0x4000000
+[15987] key val=0x800 type=0x20000000
+[16071] redraw 37 ms
+[16085] key val=0x800 type=0x4000000
+[16489] key val=0x20 type=0x20000000
+[16532] redraw 37 ms
+[16545] key val=0x20 type=0x4000000
+[16926] key val=0x20 type=0x20000000
+[16970] redraw 37 ms
+[16985] key val=0x20 type=0x4000000
+[17396] key val=0x400 type=0x20000000
+[17485] redraw 41 ms
+[17495] key val=0x400 type=0x4000000
+[17975] key val=0x0 type=0x0
+[18297] key val=0x20 type=0x20000000
+[18381] redraw 77 ms
+[18395] key val=0x20 type=0x4000000
+[18837] key val=0x20 type=0x20000000
+[18921] redraw 77 ms
+[18935] key val=0x20 type=0x4000000
+[19377] key val=0x20 type=0x20000000
+[19462] redraw 78 ms
+[19475] key val=0x20 type=0x4000000
+[19857] key val=0x20 type=0x20000000
+[19945] key val=0x20 type=0x4000000
+[20817] key val=0x20 type=0x20000000
+[20905] key val=0x20 type=0x4000000
+[21297] key val=0x20 type=0x20000000
+[21385] key val=0x20 type=0x4000000
+[21837] key val=0x20 type=0x20000000
+[21925] key val=0x20 type=0x4000000
+[22307] key val=0x20 type=0x20000000
+[22395] key val=0x20 type=0x4000000
+[22967] key val=0x20 type=0x20000000
+[23055] key val=0x20 type=0x4000000
+[23567] key val=0x800 type=0x20000000
+[23655] key val=0x800 type=0x4000000
+[24514] key val=0x0 type=0x0
+[24897] key val=0x20 type=0x20000000
+[24944] key val=0x20 type=0x4000000
+[25398] key val=0x20 type=0x20000000
+[25444] key val=0x20 type=0x4000000
+[25867] key val=0x20 type=0x20000000
+[25914] key val=0x20 type=0x4000000
+[26337] key val=0x20 type=0x20000000
+[26384] key val=0x20 type=0x4000000
+[26774] key val=0x20 type=0x20000000
+[26824] key val=0x20 type=0x4000000
+[27212] key val=0x20 type=0x20000000
+[27264] key val=0x20 type=0x4000000
+[27416] key val=0x20 type=0x20000000
+[27464] key val=0x20 type=0x4000000
+[27556] key val=0x20 type=0x20000000
+[27604] key val=0x20 type=0x4000000
+[27774] key val=0x0 type=0x0
+[28396] key val=0x20 type=0x20000000
+[28444] key val=0x20 type=0x4000000
+[28898] key val=0x20 type=0x20000000
+[28944] key val=0x20 type=0x4000000
+[29367] key val=0x20 type=0x20000000
+[29414] key val=0x20 type=0x4000000
+[29805] key val=0x20 type=0x20000000
+[29854] key val=0x20 type=0x4000000
+[30242] key val=0x20 type=0x20000000
+[30294] key val=0x20 type=0x4000000
+[30679] key val=0x20 type=0x20000000
+[30734] key val=0x20 type=0x4000000
+[31181] key val=0x10 type=0x20000000
+[31234] key val=0x10 type=0x4000000
+[32027] key val=0x20 type=0x20000000
+[32074] key val=0x20 type=0x4000000
+[32806] key val=0x10 type=0x20000000
+[32904] key val=0x10 type=0x4000000
+[33347] key val=0x400 type=0x20000000
+[33444] key val=0x400 type=0x4000000
+[34847] key val=0x20 type=0x20000000
+[34934] key val=0x20 type=0x4000000
+[35316] key val=0x20 type=0x20000000
+[35404] key val=0x20 type=0x4000000
+[35516] key val=0x20 type=0x20000000
+[35604] key val=0x20 type=0x4000000
+[35777] key val=0x20 type=0x20000000
+[35874] key val=0x20 type=0x4000000
+[36278] key val=0x20 type=0x20000000
+[36364] key val=0x20 type=0x4000000
+[36715] key val=0x20 type=0x20000000
+[36804] key val=0x20 type=0x4000000
+[37153] key val=0x20 type=0x20000000
+[37244] key val=0x20 type=0x4000000
+[37655] key val=0x20 type=0x20000000
+[37744] key val=0x20 type=0x4000000
+[38137] key val=0x20 type=0x20000000
+[38224] key val=0x20 type=0x4000000
+[38677] key val=0x20 type=0x20000000
+[38764] key val=0x20 type=0x4000000
+[39337] key val=0x20 type=0x20000000
+[39424] key val=0x20 type=0x4000000
+[39838] key val=0x20 type=0x20000000
+[39924] key val=0x20 type=0x4000000
+[40327] key val=0x20 type=0x20000000
+[40414] key val=0x20 type=0x4000000
+[40807] key val=0x20 type=0x20000000
+[40894] key val=0x20 type=0x4000000
+[41287] key val=0x20 type=0x20000000
+[41374] key val=0x20 type=0x4000000
+[41756] key val=0x20 type=0x20000000
+[41844] key val=0x20 type=0x4000000
+[42194] key val=0x20 type=0x20000000
+[42284] key val=0x20 type=0x4000000
+[42354] key val=0x0 type=0x0
+[43846] key val=0x400 type=0x20000000
+[43940] launch rom /mnt/card/game/nes/M/Mario Bros. (World).nes
+[43947]   emulator /mnt/card/jellix/emulator.app
+[43954]   system nes
+[43961] launch: /mnt/card/jellix/emulator.app --core /mnt/card/jellix/cores/nes.so --rom "/mnt/card/game/nes/M/Mario Bros. (World).nes"
+[44005] sync send=1 reply=1
+[44033] key val=0x400 type=0x4000000
+[44044] screensaver 0 min -> 0
+[44059] auto standby 0 min -> 0
+[64633] msg 1002
+[84643] msg 1002
+[104712] msg 1002
+[104719] msg 100
+[104832] msg 1001
+[104839] quit
+[104868] === jellix launcher end ===
+[3701] === jellix launcher start ===
+[3701] argv[0]=/mnt/diska/apps/launcher/launcher.app
+[4159] applib_init 1
+[4159] window 52
+[4230] message loop
+[4230] key val=0x0 type=0x0
+[4288] msg 1005
+[4770] ready after 274 ms res=1
+[4779] emulator found
+[4789] Jellix launcher 1.6 build Dec  9 2026 11:04:52
+[4798] root /mnt/card
+[4807] zapps /mnt/card/zapps_CD3676_xy_emu_nor_card
+[4817] stock emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[4826] settings lang=ru theme=Jellix thumb=1 tile_fav=1 tile_rec=1 tile_cont=1 sort=asc fav_first=0 hide_ext=1 verbose=1
+[4835] themes=6 systems=8 favorites=0 recent=2 tiles=10 apps=5 fonts=1
+[4847] sys gba exts=gba dir=/mnt/card/game/gba app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libg1+.so
+[4860] sys gb exts=gb,gbc,gb1 dir=/mnt/card/game/gb app=/mnt/card/jellix/emulator.app lib=jellix/cores/gb.so -> 
+[4878] sys nes exts=nes dir=/mnt/card/game/nes app=/mnt/card/jellix/emulator.app lib=jellix/cores/nes.so -> 
+[4889] sys sfc exts=sfc,smc dir=/mnt/card/game/sfc app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsfc+.so
+[4900] sys md exts=md,smd,gen dir=/mnt/card/game/md app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libm1+.so
+[4911] sys cp1 exts=cp1 dir=/mnt/card/game/cp1 app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsg1+.so
+[4927] sys ps exts=ps dir=/mnt/card/game/ps app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libp1.so
+[4942] sys chip8 exts=ch8,c8 dir=/mnt/card/game/chip8 app=/mnt/card/jellix/emulator.app lib=jellix/cores/chip8.so -> 
+[4955] backlight 2 -> 0
+[4965] volume 3 -> -1
+[4975] cpu profile 2 (27..27) rc=0
+[4985] raw keys 0 rc=1
+[4995] screensaver 0 min -> 0
+[5002] auto standby 0 min -> 0
+[5010] main_disk (0=none 2=card) 2
+[5103] redraw 86 ms
+[5111] msg 1013
+[6918] key val=0x200 type=0x20000000
+[6957] redraw 33 ms
+[7015] key val=0x200 type=0x4000000
+[7777] key val=0x100 type=0x20000000
+[7817] redraw 33 ms
+[7875] key val=0x100 type=0x4000000
+[8317] key val=0x200 type=0x20000000
+[8357] redraw 33 ms
+[8415] key val=0x200 type=0x4000000
+[8787] key val=0x200 type=0x20000000
+[8826] redraw 33 ms
+[8835] key val=0x200 type=0x4000000
+[9224] key val=0x200 type=0x20000000
+[9264] redraw 33 ms
+[9275] key val=0x200 type=0x4000000
+[10607] key val=0x20 type=0x20000000
+[10659] redraw 45 ms
+[10705] key val=0x20 type=0x4000000
+[11397] key val=0x10 type=0x20000000
+[11437] redraw 33 ms
+[11495] key val=0x10 type=0x4000000
+[12607] key val=0x20 type=0x20000000
+[12647] redraw 33 ms
+[12655] key val=0x20 type=0x4000000
+[13207] key val=0x200 type=0x20000000
+[13247] redraw 33 ms
+[13365] key val=0x200 type=0x4000000
+[14537] key val=0x10 type=0x20000000
+[14577] redraw 33 ms
+[14635] key val=0x10 type=0x4000000
+[15557] key val=0x20 type=0x20000000
+[15597] redraw 33 ms
+[15605] key val=0x20 type=0x4000000
+[16027] key val=0x400 type=0x20000000
+[16033] open tile Настройки
+[16087] redraw 47 ms
+[16095] key val=0x400 type=0x4000000
+[17117] key val=0x800 type=0x20000000
+[17319] redraw 46 ms
+[17335] key val=0x800 type=0x4000000
+[17777] key val=0x100 type=0x20000000
+[17817] redraw 33 ms
+[17875] key val=0x100 type=0x4000000
+[18279] key val=0x400 type=0x20000000
+[18286] open tile Приложения
+[18341] redraw 41 ms
+[18355] key val=0x400 type=0x4000000
+[19977] key val=0x20 type=0x20000000
+[20022] redraw 38 ms
+[20035] key val=0x20 type=0x4000000
+[22017] key val=0x400 type=0x20000000
+[22024] launch app /mnt/card/jellix/apps/nanojava.app
+[22031] launch: /mnt/card/jellix/apps/nanojava.app
+[22095] sync send=1 reply=1
+[22125] key val=0x400 type=0x4000000
+[22305] screensaver 0 min -> 0
+[22320] auto standby 0 min -> 0
+[22365] redraw 39 ms
+[3700] === jellix launcher start ===
+[3700] argv[0]=/mnt/diska/apps/launcher/launcher.app
+[4158] applib_init 1
+[4158] window 52
+[4229] message loop
+[4229] key val=0x0 type=0x0
+[4287] msg 1005
+[4789] ready after 274 ms res=1
+[4799] emulator found
+[4808] Jellix launcher 1.6 build Dec  9 2026 11:04:52
+[4817] root /mnt/card
+[4827] zapps /mnt/card/zapps_CD3676_xy_emu_nor_card
+[4836] stock emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[4846] settings lang=ru theme=Jellix thumb=1 tile_fav=1 tile_rec=1 tile_cont=1 sort=asc fav_first=0 hide_ext=1 verbose=1
+[4855] themes=6 systems=8 favorites=0 recent=2 tiles=10 apps=5 fonts=1
+[4866] sys gba exts=gba dir=/mnt/card/game/gba app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libg1+.so
+[4880] sys gb exts=gb,gbc,gb1 dir=/mnt/card/game/gb app=/mnt/card/jellix/emulator.app lib=jellix/cores/gb.so -> 
+[4898] sys nes exts=nes dir=/mnt/card/game/nes app=/mnt/card/jellix/emulator.app lib=jellix/cores/nes.so -> 
+[4909] sys sfc exts=sfc,smc dir=/mnt/card/game/sfc app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsfc+.so
+[4921] sys md exts=md,smd,gen dir=/mnt/card/game/md app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libm1+.so
+[4932] sys cp1 exts=cp1 dir=/mnt/card/game/cp1 app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsg1+.so
+[4944] sys ps exts=ps dir=/mnt/card/game/ps app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libp1.so
+[4959] sys chip8 exts=ch8,c8 dir=/mnt/card/game/chip8 app=/mnt/card/jellix/emulator.app lib=jellix/cores/chip8.so -> 
+[4974] backlight 2 -> 0
+[4984] volume 3 -> -1
+[4994] cpu profile 2 (27..27) rc=0
+[5014] raw keys 0 rc=1
+[5024] screensaver 0 min -> 0
+[5031] auto standby 0 min -> 0
+[5039] main_disk (0=none 2=card) 2
+[5141] redraw 95 ms
+[5150] msg 1013
+[5717] key val=0x200 type=0x20000000
+[5756] redraw 33 ms
+[5874] key val=0x200 type=0x4000000
+[6186] key val=0x200 type=0x20000000
+[6226] redraw 33 ms
+[6234] key val=0x200 type=0x4000000
+[6624] key val=0x200 type=0x20000000
+[6673] redraw 42 ms
+[6684] key val=0x200 type=0x4000000
+[6826] key val=0x200 type=0x20000000
+[6866] redraw 33 ms
+[6874] key val=0x200 type=0x4000000
+[7386] key val=0x20 type=0x20000000
+[7426] redraw 33 ms
+[7434] key val=0x20 type=0x4000000
+[7856] key val=0x400 type=0x20000000
+[7863] open tile Настройки
+[7916] redraw 47 ms
+[7924] key val=0x400 type=0x4000000
+[8456] key val=0x20 type=0x20000000
+[8509] redraw 46 ms
+[8524] key val=0x20 type=0x4000000
+[8936] key val=0x800 type=0x20000000
+[9143] redraw 38 ms
+[9154] key val=0x800 type=0x4000000
+[9735] key val=0x100 type=0x20000000
+[9775] redraw 33 ms
+[9824] key val=0x100 type=0x4000000
+[17376] key val=0x400 type=0x20000000
+[17383] open tile Приложения
+[17438] redraw 41 ms
+[17474] key val=0x400 type=0x4000000
+[17976] key val=0x20 type=0x20000000
+[18021] redraw 38 ms
+[18034] key val=0x20 type=0x4000000
+[18446] key val=0x20 type=0x20000000
+[18490] redraw 37 ms
+[18504] key val=0x20 type=0x4000000
+[18947] key val=0x400 type=0x20000000
+[18954] launch app /mnt/card/jellix/apps/2nanojava.app
+[18961] launch: /mnt/card/jellix/apps/2nanojava.app
+[19024] sync send=1 reply=1
+[19054] key val=0x400 type=0x4000000
+[19064] screensaver 0 min -> 0
+[19070] auto standby 0 min -> 0
+[19142] redraw 38 ms
+[3701] === jellix launcher start ===
+[3701] argv[0]=/mnt/diska/apps/launcher/launcher.app
+[4159] applib_init 1
+[4159] window 52
+[4230] message loop
+[4230] key val=0x0 type=0x0
+[4288] msg 1005
+[4783] ready after 274 ms res=1
+[4792] emulator found
+[4801] Jellix launcher 1.6 build Dec  9 2026 11:04:52
+[4811] root /mnt/card
+[4820] zapps /mnt/card/zapps_CD3676_xy_emu_nor_card
+[4829] stock emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[4839] settings lang=ru theme=Jellix thumb=1 tile_fav=1 tile_rec=1 tile_cont=1 sort=asc fav_first=0 hide_ext=1 verbose=1
+[4848] themes=6 systems=8 favorites=0 recent=2 tiles=10 apps=5 fonts=1
+[4860] sys gba exts=gba dir=/mnt/card/game/gba app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libg1+.so
+[4873] sys gb exts=gb,gbc,gb1 dir=/mnt/card/game/gb app=/mnt/card/jellix/emulator.app lib=jellix/cores/gb.so -> 
+[4891] sys nes exts=nes dir=/mnt/card/game/nes app=/mnt/card/jellix/emulator.app lib=jellix/cores/nes.so -> 
+[4903] sys sfc exts=sfc,smc dir=/mnt/card/game/sfc app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsfc+.so
+[4914] sys md exts=md,smd,gen dir=/mnt/card/game/md app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libm1+.so
+[4926] sys cp1 exts=cp1 dir=/mnt/card/game/cp1 app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsg1+.so
+[4937] sys ps exts=ps dir=/mnt/card/game/ps app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libp1.so
+[4952] sys chip8 exts=ch8,c8 dir=/mnt/card/game/chip8 app=/mnt/card/jellix/emulator.app lib=jellix/cores/chip8.so -> 
+[4965] backlight 2 -> 0
+[4975] volume 3 -> -1
+[4985] cpu profile 2 (27..27) rc=0
+[4995] raw keys 0 rc=1
+[5005] screensaver 0 min -> 0
+[5012] auto standby 0 min -> 0
+[5020] main_disk (0=none 2=card) 2
+[5113] redraw 86 ms
+[5121] msg 1013
+[5658] key val=0x200 type=0x20000000
+[5697] redraw 33 ms
+[5815] key val=0x200 type=0x4000000
+[6127] key val=0x200 type=0x20000000
+[6167] redraw 33 ms
+[6175] key val=0x200 type=0x4000000
+[6564] key val=0x200 type=0x20000000
+[6604] redraw 33 ms
+[6615] key val=0x200 type=0x4000000
+[7034] key val=0x20 type=0x20000000
+[7073] redraw 32 ms
+[7085] key val=0x20 type=0x4000000
+[7535] key val=0x400 type=0x20000000
+[7542] open tile Приложения
+[7609] redraw 42 ms
+[7625] key val=0x400 type=0x4000000
+[8317] key val=0x20 type=0x20000000
+[8362] redraw 38 ms
+[8375] key val=0x20 type=0x4000000
+[8787] key val=0x20 type=0x20000000
+[8831] redraw 38 ms
+[8845] key val=0x20 type=0x4000000
+[9256] key val=0x20 type=0x20000000
+[9301] redraw 38 ms
+[9315] key val=0x20 type=0x4000000
+[10337] key val=0x400 type=0x20000000
+[10344] launch app /mnt/card/jellix/apps/3nanojava.app
+[10351] launch: /mnt/card/jellix/apps/3nanojava.app
+[10415] sync send=1 reply=1
+[10445] key val=0x400 type=0x4000000
+[10455] screensaver 0 min -> 0
+[10461] auto standby 0 min -> 0
+[10674] redraw 39 ms
+[3700] === jellix launcher start ===
+[3700] argv[0]=/mnt/diska/apps/launcher/launcher.app
+[4158] applib_init 1
+[4158] window 52
+[4229] message loop
+[4229] key val=0x0 type=0x0
+[4287] msg 1005
+[4779] ready after 274 ms res=1
+[4788] emulator found
+[4798] Jellix launcher 1.6 build Dec  9 2026 11:04:52
+[4807] root /mnt/card
+[4816] zapps /mnt/card/zapps_CD3676_xy_emu_nor_card
+[4826] stock emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[4835] settings lang=ru theme=Jellix thumb=1 tile_fav=1 tile_rec=1 tile_cont=1 sort=asc fav_first=0 hide_ext=1 verbose=1
+[4844] themes=6 systems=8 favorites=0 recent=2 tiles=10 apps=5 fonts=1
+[4856] sys gba exts=gba dir=/mnt/card/game/gba app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libg1+.so
+[4869] sys gb exts=gb,gbc,gb1 dir=/mnt/card/game/gb app=/mnt/card/jellix/emulator.app lib=jellix/cores/gb.so -> 
+[4887] sys nes exts=nes dir=/mnt/card/game/nes app=/mnt/card/jellix/emulator.app lib=jellix/cores/nes.so -> 
+[4898] sys sfc exts=sfc,smc dir=/mnt/card/game/sfc app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsfc+.so
+[4909] sys md exts=md,smd,gen dir=/mnt/card/game/md app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libm1+.so
+[4921] sys cp1 exts=cp1 dir=/mnt/card/game/cp1 app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsg1+.so
+[4933] sys ps exts=ps dir=/mnt/card/game/ps app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libp1.so
+[4947] sys chip8 exts=ch8,c8 dir=/mnt/card/game/chip8 app=/mnt/card/jellix/emulator.app lib=jellix/cores/chip8.so -> 
+[4964] backlight 2 -> 0
+[4974] volume 3 -> -1
+[4984] cpu profile 2 (27..27) rc=0
+[4994] raw keys 0 rc=1
+[5004] screensaver 0 min -> 0
+[5011] auto standby 0 min -> 0
+[5019] main_disk (0=none 2=card) 2
+[5112] redraw 86 ms
+[5120] msg 1013
+[5777] key val=0x200 type=0x20000000
+[5816] redraw 33 ms
+[5874] key val=0x200 type=0x4000000
+[6246] key val=0x200 type=0x20000000
+[6286] redraw 33 ms
+[6294] key val=0x200 type=0x4000000
+[6684] key val=0x200 type=0x20000000
+[6723] redraw 32 ms
+[6734] key val=0x200 type=0x4000000
+[7153] key val=0x200 type=0x20000000
+[7193] redraw 32 ms
+[7204] key val=0x200 type=0x4000000
+[7622] key val=0x20 type=0x20000000
+[7662] redraw 33 ms
+[7674] key val=0x20 type=0x4000000
+[8106] key val=0x100 type=0x20000000
+[8146] redraw 33 ms
+[8204] key val=0x100 type=0x4000000
+[9966] key val=0x400 type=0x20000000
+[9973] open tile Приложения
+[10028] redraw 41 ms
+[10044] key val=0x400 type=0x4000000
+[10866] key val=0x20 type=0x20000000
+[10911] redraw 38 ms
+[10924] key val=0x20 type=0x4000000
+[11368] key val=0x800 type=0x20000000
+[11407] redraw 33 ms
+[11424] key val=0x800 type=0x4000000
+[12096] key val=0x200 type=0x20000000
+[12136] redraw 33 ms
+[12194] key val=0x200 type=0x4000000
+[12576] key val=0x400 type=0x20000000
+[12583] open tile Настройки
+[12636] redraw 46 ms
+[12674] key val=0x400 type=0x4000000
+[13306] key val=0x800 type=0x20000000
+[13509] redraw 37 ms
+[13524] key val=0x800 type=0x4000000
+[13846] key val=0x100 type=0x20000000
+[13886] redraw 33 ms
+[13894] key val=0x100 type=0x4000000
+[14284] key val=0x100 type=0x20000000
+[14333] redraw 42 ms
+[14344] key val=0x100 type=0x4000000
+[15126] key val=0x400 type=0x20000000
+[15133] open tile Файлы
+[15208] redraw 63 ms
+[15225] key val=0x400 type=0x4000000
+[15856] key val=0x800 type=0x20000000
+[15896] redraw 33 ms
+[15954] key val=0x800 type=0x4000000
+[16516] key val=0x10 type=0x20000000
+[16556] redraw 33 ms
+[16614] key val=0x10 type=0x4000000
+[17256] key val=0x200 type=0x20000000
+[17296] redraw 33 ms
+[17354] key val=0x200 type=0x4000000
+[18286] key val=0x400 type=0x20000000
+[18293] open tile GBA
+[18332] redraw 29 ms
+[18384] key val=0x400 type=0x4000000
+[19376] key val=0x20 type=0x20000000
+[19412] redraw 29 ms
+[19424] key val=0x20 type=0x4000000
+[19846] key val=0x400 type=0x20000000
+[19890] redraw 34 ms
+[19904] key val=0x400 type=0x4000000
+[20456] key val=0x20 type=0x20000000
+[20527] redraw 64 ms
+[20544] key val=0x20 type=0x4000000
+[20926] key val=0x400 type=0x20000000
+[21007] launch rom /mnt/card/game/gba/Kirby（2作）/Kirby & The Amazing Mirror.gba
+[21014]   emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[21021]   system gba
+[21027] launch: /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app playing "/mnt/card/game/gba/Kirby（2作）/Kirby & The Amazing Mirror.gba"
+[21080] sync send=1 reply=1
+[21104] key val=0x400 type=0x4000000
+[21114] screensaver 0 min -> 0
+[21122] auto standby 0 min -> 0
+[21352] redraw 58 ms
+[24710] msg 2015
+[3700] === jellix launcher start ===
+[3700] argv[0]=/mnt/diska/apps/launcher/launcher.app
+[4158] applib_init 1
+[4158] window 52
+[4229] message loop
+[4229] key val=0x0 type=0x0
+[4287] msg 1005
+[4722] ready after 274 ms res=1
+[4732] emulator found
+[4742] Jellix launcher 1.6 build Dec  9 2026 11:04:52
+[4751] root /mnt/card
+[4760] zapps /mnt/card/zapps_CD3676_xy_emu_nor_card
+[4769] stock emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[4779] settings lang=ru theme=Jellix thumb=1 tile_fav=1 tile_rec=1 tile_cont=1 sort=asc fav_first=0 hide_ext=1 verbose=1
+[4788] themes=6 systems=8 favorites=0 recent=3 tiles=10 apps=5 fonts=1
+[4800] sys gba exts=gba dir=/mnt/card/game/gba app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libg1+.so
+[4813] sys gb exts=gb,gbc,gb1 dir=/mnt/card/game/gb app=/mnt/card/jellix/emulator.app lib=jellix/cores/gb.so -> 
+[4830] sys nes exts=nes dir=/mnt/card/game/nes app=/mnt/card/jellix/emulator.app lib=jellix/cores/nes.so -> 
+[4842] sys sfc exts=sfc,smc dir=/mnt/card/game/sfc app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsfc+.so
+[4869] sys md exts=md,smd,gen dir=/mnt/card/game/md app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libm1+.so
+[4880] sys cp1 exts=cp1 dir=/mnt/card/game/cp1 app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsg1+.so
+[4891] sys ps exts=ps dir=/mnt/card/game/ps app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libp1.so
+[4906] sys chip8 exts=ch8,c8 dir=/mnt/card/game/chip8 app=/mnt/card/jellix/emulator.app lib=jellix/cores/chip8.so -> 
+[4924] backlight 2 -> 0
+[4934] volume 3 -> -1
+[4944] cpu profile 2 (27..27) rc=0
+[4954] raw keys 0 rc=1
+[4964] screensaver 0 min -> 0
+[4971] auto standby 0 min -> 0
+[4979] main_disk (0=none 2=card) 2
+[5105] redraw 88 ms
+[5113] msg 1013
+[5597] key val=0x200 type=0x20000000
+[5636] redraw 33 ms
+[5694] key val=0x200 type=0x4000000
+[6045] key val=0x200 type=0x20000000
+[6085] redraw 33 ms
+[6134] key val=0x200 type=0x4000000
+[6246] key val=0x200 type=0x20000000
+[6286] redraw 33 ms
+[6334] key val=0x200 type=0x4000000
+[6386] key val=0x200 type=0x20000000
+[6458] redraw 33 ms
+[6484] key val=0x200 type=0x4000000
+[6986] key val=0x20 type=0x20000000
+[7058] redraw 33 ms
+[7074] key val=0x20 type=0x4000000
+[7488] key val=0x400 type=0x20000000
+[7494] open tile Настройки
+[7548] redraw 47 ms
+[7595] key val=0x400 type=0x4000000
+[8406] key val=0x800 type=0x20000000
+[8609] redraw 37 ms
+[8624] key val=0x800 type=0x4000000
+[9006] key val=0x10 type=0x20000000
+[9078] redraw 33 ms
+[9104] key val=0x10 type=0x4000000
+[9476] key val=0x400 type=0x20000000
+[9482] open tile NES
+[9578] redraw 41 ms
+[9624] key val=0x400 type=0x4000000
+[10256] key val=0x20 type=0x20000000
+[10332] redraw 37 ms
+[10344] key val=0x20 type=0x4000000
+[10694] key val=0x20 type=0x20000000
+[10770] redraw 38 ms
+[10784] key val=0x20 type=0x4000000
+[11131] key val=0x400 type=0x20000000
+[11232] redraw 49 ms
+[11284] key val=0x400 type=0x4000000
+[12167] key val=0x800 type=0x20000000
+[12263] redraw 37 ms
+[12314] key val=0x800 type=0x4000000
+[12669] key val=0x800 type=0x20000000
+[12740] redraw 33 ms
+[12754] key val=0x800 type=0x4000000
+[13396] key val=0x100 type=0x20000000
+[13468] redraw 33 ms
+[13494] key val=0x100 type=0x4000000
+[16916] key val=0x400 type=0x20000000
+[16923] open tile GBA
+[16962] redraw 29 ms
+[17014] key val=0x400 type=0x4000000
+[18896] key val=0x800 type=0x20000000
+[18968] redraw 33 ms
+[18994] key val=0x800 type=0x4000000
+[20756] key val=0x20 type=0x20000000
+[20828] redraw 33 ms
+[20844] key val=0x20 type=0x4000000
+[21656] key val=0x100 type=0x20000000
+[21696] redraw 33 ms
+[21814] key val=0x100 type=0x4000000
+[22496] key val=0x200 type=0x20000000
+[22536] redraw 33 ms
+[22594] key val=0x200 type=0x4000000
+[23336] key val=0x100 type=0x20000000
+[23376] redraw 33 ms
+[23424] key val=0x100 type=0x4000000
+[23774] key val=0x400 type=0x20000000
+[23813] open tile Файлы
+[23873] redraw 49 ms
+[23884] key val=0x400 type=0x4000000
+[24326] key val=0x20 type=0x20000000
+[24377] redraw 45 ms
+[24423] key val=0x20 type=0x4000000
+[24986] key val=0x400 type=0x20000000
+[25037] redraw 43 ms
+[25083] key val=0x400 type=0x4000000
+[25487] key val=0x20 type=0x20000000
+[25573] key val=0x20 type=0x4000000
+[25925] key val=0x20 type=0x20000000
+[25983] key val=0x20 type=0x4000000
+[26125] key val=0x20 type=0x20000000
+[26183] key val=0x20 type=0x4000000
+[26266] key val=0x20 type=0x20000000
+[26333] key val=0x20 type=0x4000000
+[26703] key val=0x20 type=0x20000000
+[26773] key val=0x20 type=0x4000000
+[27215] key val=0x20 type=0x20000000
+[27273] key val=0x20 type=0x4000000
+[27717] key val=0x400 type=0x20000000
+[27763] key val=0x400 type=0x4000000
+[28506] key val=0x800 type=0x20000000
+[28553] key val=0x800 type=0x4000000
+[29296] key val=0x400 type=0x20000000
+[29302] open tile Файлы
+[29373] key val=0x400 type=0x4000000
+[29753] key val=0x0 type=0x0
+[30376] key val=0x20 type=0x20000000
+[30473] key val=0x20 type=0x4000000
+[31636] key val=0x400 type=0x20000000
+[31753] key val=0x400 type=0x4000000
+[32076] key val=0x10 type=0x20000000
+[32233] key val=0x10 type=0x4000000
+[32556] key val=0x10 type=0x20000000
+[32613] key val=0x10 type=0x4000000
+[33466] key val=0x20 type=0x20000000
+[33523] key val=0x20 type=0x4000000
+[33903] key val=0x20 type=0x20000000
+[33963] key val=0x20 type=0x4000000
+[34105] key val=0x20 type=0x20000000
+[34163] key val=0x20 type=0x4000000
+[34246] key val=0x20 type=0x20000000
+[34343] key val=0x20 type=0x4000000
+[34785] key val=0x20 type=0x20000000
+[34843] key val=0x20 type=0x4000000
+[35287] key val=0x20 type=0x20000000
+[35353] key val=0x20 type=0x4000000
+[35788] key val=0x10 type=0x20000000
+[35843] key val=0x10 type=0x4000000
+[36258] key val=0x400 type=0x20000000
+[36303] key val=0x400 type=0x4000000
+[36986] key val=0x800 type=0x20000000
+[37033] key val=0x800 type=0x4000000
+[37586] key val=0x400 type=0x20000000
+[37592] open tile Файлы
+[37684] key val=0x400 type=0x4000000
+[38376] key val=0x10 type=0x20000000
+[38473] key val=0x10 type=0x4000000
+[38976] key val=0x10 type=0x20000000
+[39033] key val=0x10 type=0x4000000
+[39646] key val=0x20 type=0x20000000
+[39703] key val=0x20 type=0x4000000
+[40376] key val=0x20 type=0x20000000
+[40433] key val=0x20 type=0x4000000
+[40877] key val=0x20 type=0x20000000
+[40933] key val=0x20 type=0x4000000
+[41486] key val=0x10 type=0x20000000
+[41583] key val=0x10 type=0x4000000
+[41955] key val=0x10 type=0x20000000
+[42013] key val=0x10 type=0x4000000
+[42736] key val=0x20 type=0x20000000
+[42793] key val=0x20 type=0x4000000
+[43173] key val=0x20 type=0x20000000
+[43233] key val=0x20 type=0x4000000
+[43611] key val=0x20 type=0x20000000
+[43683] key val=0x20 type=0x4000000
+[43815] key val=0x20 type=0x20000000
+[43872] key val=0x20 type=0x4000000
+[44135] key val=0x20 type=0x20000000
+[44192] key val=0x20 type=0x4000000
+[44615] key val=0x20 type=0x20000000
+[44672] key val=0x20 type=0x4000000
+[45085] key val=0x400 type=0x20000000
+[45123] key val=0x400 type=0x4000000
+[45715] key val=0x800 type=0x20000000
+[45812] key val=0x800 type=0x4000000
+[46315] key val=0x10 type=0x20000000
+[46372] key val=0x10 type=0x4000000
+[47155] key val=0x10 type=0x20000000
+[47312] key val=0x10 type=0x4000000
+[48475] key val=0x400 type=0x20000000
+[48572] key val=0x400 type=0x4000000
+[49855] key val=0x800 type=0x20000000
+[49912] key val=0x800 type=0x4000000
+[50334] key val=0x10 type=0x20000000
+[50412] key val=0x10 type=0x4000000
+[50835] key val=0x10 type=0x20000000
+[50892] key val=0x10 type=0x4000000
+[51705] key val=0x20 type=0x20000000
+[51762] key val=0x20 type=0x4000000
+[52142] key val=0x20 type=0x20000000
+[52202] key val=0x20 type=0x4000000
+[52345] key val=0x20 type=0x20000000
+[52403] key val=0x20 type=0x4000000
+[53885] key val=0x10 type=0x20000000
+[53983] key val=0x10 type=0x4000000
+[54355] key val=0x10 type=0x20000000
+[54412] key val=0x10 type=0x4000000
+[54792] key val=0x10 type=0x20000000
+[54862] key val=0x10 type=0x4000000
+[93051] launch rom /mnt/card/game/gbc/A/A little boy in Paris.gbc
+[93058]   emulator /mnt/card/jellix/emulator.app
+[93065]   system gb
+[93072] launch: /mnt/card/jellix/emulator.app --core /mnt/card/jellix/cores/gb.so --rom "/mnt/card/game/gbc/A/A little boy in Paris.gbc"
+[93114] sync send=1 reply=1
+[93151] screensaver 0 min -> 0
+[93159] auto standby 0 min -> 0
+[3700] === jellix launcher start ===
+[3700] argv[0]=/mnt/diska/apps/launcher/launcher.app
+[4158] applib_init 1
+[4158] window 52
+[4229] message loop
+[4229] key val=0x0 type=0x0
+[4287] msg 1005
+[4720] ready after 274 ms res=1
+[4731] emulator found
+[4740] Jellix launcher 1.6 build Dec  9 2026 11:04:52
+[4750] root /mnt/card
+[4759] zapps /mnt/card/zapps_CD3676_xy_emu_nor_card
+[4768] stock emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[4777] settings lang=ru theme=Jellix thumb=1 tile_fav=1 tile_rec=1 tile_cont=1 sort=asc fav_first=0 hide_ext=1 verbose=1
+[4787] themes=6 systems=8 favorites=0 recent=4 tiles=10 apps=5 fonts=1
+[4799] sys gba exts=gba dir=/mnt/card/game/gba app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libg1+.so
+[4812] sys gb exts=gb,gbc,gb1 dir=/mnt/card/game/gb app=/mnt/card/jellix/emulator.app lib=jellix/cores/gb.so -> 
+[4829] sys nes exts=nes dir=/mnt/card/game/nes app=/mnt/card/jellix/emulator.app lib=jellix/cores/nes.so -> 
+[4841] sys sfc exts=sfc,smc dir=/mnt/card/game/sfc app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsfc+.so
+[4852] sys md exts=md,smd,gen dir=/mnt/card/game/md app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libm1+.so
+[4864] sys cp1 exts=cp1 dir=/mnt/card/game/cp1 app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsg1+.so
+[4876] sys ps exts=ps dir=/mnt/card/game/ps app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libp1.so
+[4890] sys chip8 exts=ch8,c8 dir=/mnt/card/game/chip8 app=/mnt/card/jellix/emulator.app lib=jellix/cores/chip8.so -> 
+[4904] backlight 2 -> 0
+[4914] volume 3 -> -1
+[4925] cpu profile 2 (27..27) rc=0
+[4935] raw keys 0 rc=1
+[4945] screensaver 0 min -> 0
+[4952] auto standby 0 min -> 0
+[4960] main_disk (0=none 2=card) 2
+[5054] redraw 87 ms
+[5062] msg 1013
+[5718] key val=0x200 type=0x20000000
+[5757] redraw 33 ms
+[5935] key val=0x200 type=0x4000000
+[6219] key val=0x200 type=0x20000000
+[6258] redraw 32 ms
+[6275] key val=0x200 type=0x4000000
+[6666] key val=0x200 type=0x20000000
+[6706] redraw 34 ms
+[6715] key val=0x200 type=0x4000000
+[7167] key val=0x20 type=0x20000000
+[7207] redraw 33 ms
+[7225] key val=0x20 type=0x4000000
+[7657] key val=0x200 type=0x20000000
+[7697] redraw 33 ms
+[7705] key val=0x200 type=0x4000000
+[8207] key val=0x100 type=0x20000000
+[8246] redraw 33 ms
+[8295] key val=0x100 type=0x4000000
+[8977] key val=0x200 type=0x20000000
+[9017] redraw 33 ms
+[9025] key val=0x200 type=0x4000000
+[9415] key val=0x400 type=0x20000000
+[9422] open tile Настройки
+[9475] redraw 47 ms
+[9485] key val=0x400 type=0x4000000
+[9897] key val=0x20 type=0x20000000
+[9950] redraw 46 ms
+[9965] key val=0x20 type=0x4000000
+[10628] key val=0x20 type=0x20000000
+[10682] redraw 47 ms
+[10695] key val=0x20 type=0x4000000
+[11066] key val=0x20 type=0x20000000
+[11119] redraw 47 ms
+[11135] key val=0x20 type=0x4000000
+[11503] key val=0x20 type=0x20000000
+[11557] redraw 47 ms
+[11565] key val=0x20 type=0x4000000
+[11707] key val=0x20 type=0x20000000
+[11760] redraw 46 ms
+[11775] key val=0x20 type=0x4000000
+[12208] key val=0x20 type=0x20000000
+[12262] redraw 47 ms
+[12315] key val=0x20 type=0x4000000
+[12710] key val=0x20 type=0x20000000
+[12763] redraw 47 ms
+[12775] key val=0x20 type=0x4000000
+[13147] key val=0x20 type=0x20000000
+[13200] redraw 46 ms
+[13215] key val=0x20 type=0x4000000
+[13616] key val=0x20 type=0x20000000
+[13670] redraw 47 ms
+[13695] key val=0x20 type=0x4000000
+[14097] key val=0x20 type=0x20000000
+[14151] redraw 47 ms
+[14195] key val=0x20 type=0x4000000
+[15717] key val=0x20 type=0x20000000
+[15771] redraw 47 ms
+[15785] key val=0x20 type=0x4000000
+[17097] key val=0x800 type=0x20000000
+[17227] redraw 33 ms
+[17245] key val=0x800 type=0x4000000
+[17757] key val=0x100 type=0x20000000
+[17797] redraw 33 ms
+[17855] key val=0x100 type=0x4000000
+[18259] key val=0x100 type=0x20000000
+[18298] redraw 32 ms
+[18315] key val=0x100 type=0x4000000
+[18728] key val=0x400 type=0x20000000
+[18735] open tile Файлы
+[18799] redraw 52 ms
+[18825] key val=0x400 type=0x4000000
+[19637] key val=0x20 type=0x20000000
+[19700] redraw 56 ms
+[19755] key val=0x20 type=0x4000000
+[20377] key val=0x400 type=0x20000000
+[20435] key val=0x400 type=0x4000000
+[20977] key val=0x10 type=0x20000000
+[21075] key val=0x10 type=0x4000000
+[21767] key val=0x800 type=0x20000000
+[21835] key val=0x800 type=0x4000000
+[22205] key val=0x20 type=0x20000000
+[22295] key val=0x20 type=0x4000000
+[22407] key val=0x20 type=0x20000000
+[22488] key val=0x20 type=0x4000000
+[22505] key val=0x20 type=0x20000000
+[22585] key val=0x20 type=0x4000000
+[23397] key val=0x20 type=0x20000000
+[23455] key val=0x20 type=0x4000000
+[23867] key val=0x20 type=0x20000000
+[23925] key val=0x20 type=0x4000000
+[24304] key val=0x20 type=0x20000000
+[24364] key val=0x20 type=0x4000000
+[24741] key val=0x20 type=0x20000000
+[24794] key val=0x20 type=0x4000000
+[25179] key val=0x20 type=0x20000000
+[25234] key val=0x20 type=0x4000000
+[25846] key val=0x400 type=0x20000000
+[25904] key val=0x400 type=0x4000000
+[26397] key val=0x20 type=0x20000000
+[26454] key val=0x20 type=0x4000000
+[26866] key val=0x20 type=0x20000000
+[26924] key val=0x20 type=0x4000000
+[27346] key val=0x400 type=0x20000000
+[27384] key val=0x400 type=0x4000000
+[28257] key val=0x800 type=0x20000000
+[28354] key val=0x800 type=0x4000000
+[28758] key val=0x10 type=0x20000000
+[28834] key val=0x10 type=0x4000000
+[29607] key val=0x800 type=0x20000000
+[29664] key val=0x800 type=0x4000000
+[30044] key val=0x20 type=0x20000000
+[30094] key val=0x20 type=0x4000000
+[30324] key val=0x0 type=0x0
+[30836] key val=0x10 type=0x20000000
+[30894] key val=0x10 type=0x4000000
+[31377] key val=0x20 type=0x20000000
+[31434] key val=0x20 type=0x4000000
+[31878] key val=0x400 type=0x20000000
+[31924] key val=0x400 type=0x4000000
+[32379] key val=0x20 type=0x20000000
+[32424] key val=0x20 type=0x4000000
+[32927] key val=0x20 type=0x20000000
+[32964] key val=0x20 type=0x4000000
+[33407] key val=0x400 type=0x20000000
+[33453] launch rom /mnt/card/game/gbc/A/Aladdin (U) [S][T+Spa].gb
+[33460]   emulator /mnt/card/jellix/emulator.app
+[33467]   system gb
+[33474] launch: /mnt/card/jellix/emulator.app --core /mnt/card/jellix/cores/gb.so --rom "/mnt/card/game/gbc/A/Aladdin (U) [S][T+Spa].gb"
+[33517] sync send=1 reply=1
+[33544] key val=0x400 type=0x4000000
+[33564] screensaver 0 min -> 0
+[33575] auto standby 0 min -> 0
+[3701] === jellix launcher start ===
+[3701] argv[0]=/mnt/diska/apps/launcher/launcher.app
+[4159] applib_init 1
+[4159] window 52
+[4230] message loop
+[4230] key val=0x0 type=0x0
+[4288] msg 1005
+[4701] ready after 274 ms res=1
+[4709] emulator found
+[4719] Jellix launcher 1.6 build Dec  9 2026 11:04:52
+[4728] root /mnt/card
+[4738] zapps /mnt/card/zapps_CD3676_xy_emu_nor_card
+[4747] stock emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[4757] settings lang=ru theme=Jellix thumb=1 tile_fav=1 tile_rec=1 tile_cont=1 sort=asc fav_first=0 hide_ext=1 verbose=1
+[4770] themes=6 systems=8 favorites=0 recent=5 tiles=10 apps=5 fonts=1
+[4782] sys gba exts=gba dir=/mnt/card/game/gba app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libg1+.so
+[4796] sys gb exts=gb,gbc,gb1 dir=/mnt/card/game/gb app=/mnt/card/jellix/emulator.app lib=jellix/cores/gb.so -> 
+[4813] sys nes exts=nes dir=/mnt/card/game/nes app=/mnt/card/jellix/emulator.app lib=jellix/cores/nes.so -> 
+[4824] sys sfc exts=sfc,smc dir=/mnt/card/game/sfc app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsfc+.so
+[4836] sys md exts=md,smd,gen dir=/mnt/card/game/md app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libm1+.so
+[4847] sys cp1 exts=cp1 dir=/mnt/card/game/cp1 app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsg1+.so
+[4859] sys ps exts=ps dir=/mnt/card/game/ps app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libp1.so
+[4874] sys chip8 exts=ch8,c8 dir=/mnt/card/game/chip8 app=/mnt/card/jellix/emulator.app lib=jellix/cores/chip8.so -> 
+[4885] backlight 2 -> 0
+[4895] volume 3 -> -1
+[4905] cpu profile 2 (27..27) rc=0
+[4915] raw keys 0 rc=1
+[4925] screensaver 0 min -> 0
+[4932] auto standby 0 min -> 0
+[4940] main_disk (0=none 2=card) 2
+[5034] redraw 87 ms
+[5042] msg 1013
+[14938] key val=0x200 type=0x20000000
+[14977] redraw 33 ms
+[15035] key val=0x200 type=0x4000000
+[15439] key val=0x200 type=0x20000000
+[15478] redraw 33 ms
+[15495] key val=0x200 type=0x4000000
+[15876] key val=0x200 type=0x20000000
+[15916] redraw 33 ms
+[15925] key val=0x200 type=0x4000000
+[16897] key val=0x200 type=0x20000000
+[16937] redraw 33 ms
+[16995] key val=0x200 type=0x4000000
+[17399] key val=0x400 type=0x20000000
+[17405] open tile NES
+[17486] redraw 42 ms
+[17495] key val=0x400 type=0x4000000
+[18127] key val=0x20 type=0x20000000
+[18171] redraw 37 ms
+[18226] key val=0x20 type=0x4000000
+[18597] key val=0x400 type=0x20000000
+[18688] redraw 48 ms
+[18705] key val=0x400 type=0x4000000
+[19197] key val=0x20 type=0x20000000
+[19282] redraw 78 ms
+[19295] key val=0x20 type=0x4000000
+[19708] key val=0x400 type=0x20000000
+[19791] launch rom /mnt/card/game/nes/A/Abadox - The Deadly Inner War (USA).nes
+[19798]   emulator /mnt/card/jellix/emulator.app
+[19805]   system nes
+[19812] launch: /mnt/card/jellix/emulator.app --core /mnt/card/jellix/cores/nes.so --rom "/mnt/card/game/nes/A/Abadox - The Deadly Inner War (USA).nes"
+[19858] sync send=1 reply=1
+[19885] key val=0x400 type=0x4000000
+[19905] screensaver 0 min -> 0
+[19919] auto standby 0 min -> 0
+[20137] redraw 62 ms
+[32749] msg 1011
+[32757] usb cable in: launching usb.app
+[32763] launch: /mnt/diska/apps/usb/usb.app udisk
+[33080] sync send=1 reply=1
+[38525] usb watch: card readable 0
+[46302] usb watch: card readable 1
+[46314] usb: card is back; requesting usb.app exit
+[46330] msg 2015
+[49364] usb: no foreground callback after 3s; retrying MSG_APP_QUIT once
+[49674] msg 2013
+[49684] screensaver 0 min -> 0
+[49690] auto standby 0 min -> 0
+[49733] usb: launcher foreground confirmed by manager
+[49740] key val=0x100 type=0x20000000
+[49787] redraw 41 ms
+[49804] raw keys 0 rc=1
+[49813] key val=0x100 type=0x4000000
+[51844] key val=0x20 type=0x20000000
+[51928] redraw 78 ms
+[51943] key val=0x20 type=0x4000000
+[52684] key val=0x20 type=0x20000000
+[52769] redraw 79 ms
+[52864] key val=0x20 type=0x4000000
+[54734] key val=0x10 type=0x20000000
+[54818] redraw 78 ms
+[54864] key val=0x10 type=0x4000000
+[54984] key val=0x10 type=0x20000000
+[55031] redraw 41 ms
+[55103] key val=0x10 type=0x4000000
+[55824] key val=0x400 type=0x20000000
+[55901] redraw 38 ms
+[55913] key val=0x400 type=0x4000000
+[56864] key val=0x800 type=0x20000000
+[56903] redraw 33 ms
+[56924] key val=0x800 type=0x4000000
+[57764] key val=0x20 type=0x20000000
+[57803] redraw 33 ms
+[57884] key val=0x20 type=0x4000000
+[62034] key val=0x400 type=0x20000000
+[62040] open tile Настройки
+[62093] redraw 46 ms
+[62164] key val=0x400 type=0x4000000
+[62714] key val=0x20 type=0x20000000
+[62767] redraw 47 ms
+[62834] key val=0x20 type=0x4000000
+[63013] key val=0x20 type=0x20000000
+[63066] redraw 46 ms
+[63133] key val=0x20 type=0x4000000
+[63253] key val=0x20 type=0x20000000
+[63306] redraw 46 ms
+[63323] key val=0x20 type=0x4000000
+[63493] key val=0x20 type=0x20000000
+[63546] redraw 46 ms
+[63563] key val=0x20 type=0x4000000
+[63733] key val=0x20 type=0x20000000
+[63786] redraw 46 ms
+[63853] key val=0x20 type=0x4000000
+[64033] key val=0x20 type=0x20000000
+[64086] redraw 46 ms
+[64103] key val=0x20 type=0x4000000
+[64273] key val=0x20 type=0x20000000
+[64333] key val=0x20 type=0x4000000
+[64633] key val=0x20 type=0x20000000
+[64753] key val=0x20 type=0x4000000
+[65173] key val=0x20 type=0x20000000
+[65233] key val=0x20 type=0x4000000
+[65653] key val=0x20 type=0x20000000
+[65713] key val=0x20 type=0x4000000
+[66323] key val=0x10 type=0x20000000
+[66503] key val=0x10 type=0x4000000
+[68243] key val=0x20 type=0x20000000
+[68303] key val=0x20 type=0x4000000
+[68603] key val=0x20 type=0x20000000
+[68663] key val=0x20 type=0x4000000
+[69323] key val=0x20 type=0x20000000
+[69383] key val=0x20 type=0x4000000
+[70043] key val=0x20 type=0x20000000
+[70163] key val=0x20 type=0x4000000
+[71853] key val=0x20 type=0x20000000
+[71973] key val=0x20 type=0x4000000
+[72813] key val=0x20 type=0x20000000
+[72873] key val=0x20 type=0x4000000
+[74083] key val=0x20 type=0x20000000
+[74143] key val=0x20 type=0x4000000
+[75763] key val=0x400 type=0x20000000
+[75883] key val=0x400 type=0x4000000
+[75953] raw keys 1 rc=1
+[77023] key val=0x800 type=0x20000000
+[77143] key val=0x800 type=0x4000000
+[77503] key val=0x20 type=0x20000000
+[77563] key val=0x20 type=0x4000000
+[77803] key val=0x20 type=0x20000000
+[77923] key val=0x20 type=0x4000000
+[78473] key val=0x20 type=0x20000000
+[78533] key val=0x20 type=0x4000000
+[79133] key val=0x20 type=0x20000000
+[79193] key val=0x20 type=0x4000000
+[80093] key val=0x400 type=0x20000000
+[80100] key wizard: start
+[80153] key val=0x400 type=0x4000000
+[81833] key val=0x10 type=0x20000000
+[81840] wizard UP = 0x10
+[81953] key val=0x10 type=0x4000000
+[82452] key val=0x20 type=0x20000000
+[82459] wizard DOWN = 0x20
+[82572] key val=0x20 type=0x4000000
+[83112] key val=0x40 type=0x20000000
+[83119] wizard LEFT = 0x40
+[83232] key val=0x40 type=0x4000000
+[83712] key val=0x80 type=0x20000000
+[83719] wizard: RETURN once (press again to exit)
+[83772] key val=0x80 type=0x4000000
+[84252] key val=0x0 type=0x0
+[84672] key val=0x80 type=0x20000000
+[84679] key wizard: cancelled
+[84732] key val=0x80 type=0x4000000
+[85822] key val=0x400 type=0x20000000
+[85829] open tile Настройки
+[85892] key val=0x400 type=0x4000000
+[86482] key val=0x10 type=0x20000000
+[86602] key val=0x10 type=0x4000000
+[86962] key val=0x10 type=0x20000000
+[87082] key val=0x10 type=0x4000000
+[87322] key val=0x10 type=0x20000000
+[87442] key val=0x10 type=0x4000000
+[88222] key val=0x400 type=0x20000000
+[88229] key wizard: start
+[88342] key val=0x400 type=0x4000000
+[100372] key val=0x10 type=0x20000000
+[100379] wizard UP = 0x10
+[100432] key val=0x10 type=0x4000000
+[102002] key val=0x20 type=0x20000000
+[102008] wizard DOWN = 0x20
+[102062] key val=0x20 type=0x4000000
+[102552] key val=0x40 type=0x20000000
+[102558] wizard LEFT = 0x40
+[102612] key val=0x40 type=0x4000000
+[103392] key val=0x80 type=0x20000000
+[103398] wizard: RETURN once (press again to exit)
+[103452] key val=0x80 type=0x4000000
+[104172] key val=0x80 type=0x20000000
+[104178] key wizard: cancelled
+[104292] key val=0x80 type=0x4000000
+[118542] key val=0x10 type=0x20000000
+[118612] key val=0x10 type=0x4000000
+[120152] key val=0x400 type=0x20000000
+[120158] open tile NES
+[120242] key val=0x400 type=0x4000000
+[123651] key val=0x20 type=0x20000000
+[123771] key val=0x20 type=0x4000000
+[124011] key val=0x20 type=0x20000000
+[124071] key val=0x20 type=0x4000000
+[124311] key val=0x20 type=0x20000000
+[124371] key val=0x20 type=0x4000000
+[124671] key val=0x400 type=0x20000000
+[124771] key val=0x400 type=0x4000000
+[125271] key val=0x20 type=0x20000000
+[125391] key val=0x20 type=0x4000000
+[127621] key val=0x20 type=0x20000000
+[127711] key val=0x20 type=0x4000000
+[128281] key val=0x400 type=0x20000000
+[128331] lib: no lib_dst for nes
+[128373] launch rom /mnt/card/game/nes/C/003 Contra (US version).NES
+[128379]   emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[128386]   system nes
+[128393] launch: /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app playing "/mnt/card/game/nes/C/003 Contra (US version).NES"
+[128437] sync send=1 reply=1
+[128461] key val=0x400 type=0x4000000
+[128471] screensaver 0 min -> 0
+[128479] auto standby 0 min -> 0
+[131421] msg 2013
+[131431] screensaver 0 min -> 0
+[131438] auto standby 0 min -> 0
+[131541] raw keys 1 rc=1
+[133851] key val=0x800 type=0x20000000
+[133941] key val=0x800 type=0x4000000
+[134331] key val=0x800 type=0x20000000
+[134451] key val=0x800 type=0x4000000
+[135291] key val=0x400 type=0x20000000
+[135298] open tile NES
+[135381] key val=0x400 type=0x4000000
+[135841] key val=0x20 type=0x20000000
+[135961] key val=0x20 type=0x4000000
+[136141] key val=0x20 type=0x20000000
+[136201] key val=0x20 type=0x4000000
+[136561] key val=0x20 type=0x20000000
+[136681] key val=0x20 type=0x4000000
+[136861] key val=0x400 type=0x20000000
+[136952] key val=0x400 type=0x4000000
+[141897] lib: no lib_dst for nes
+[141939] launch rom /mnt/card/game/nes/C/001 Contra2 (pirate).nes
+[141946]   emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[141953]   system nes
+[141960] launch: /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app playing "/mnt/card/game/nes/C/001 Contra2 (pirate).nes"
+[142005] sync send=1 reply=1
+[142041] screensaver 0 min -> 0
+[142048] auto standby 0 min -> 0
+[144921] msg 2013
+[144930] screensaver 0 min -> 0
+[144937] auto standby 0 min -> 0
+[145140] raw keys 1 rc=1
+[147291] lib: no lib_dst for nes
+[147333] launch rom /mnt/card/game/nes/C/001 Contra2 (pirate).nes
+[147339]   emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[147346]   system nes
+[147353] launch: /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app playing "/mnt/card/game/nes/C/001 Contra2 (pirate).nes"
+[147395] sync send=1 reply=1
+[147431] screensaver 0 min -> 0
+[147438] auto standby 0 min -> 0
+[3701] === jellix launcher start ===
+[3701] argv[0]=/mnt/diska/apps/launcher/launcher.app
+[4176] applib_init 1
+[4176] window 52
+[4240] message loop
+[4240] key val=0x0 type=0x0
+[4268] msg 1011
+[4271] usb cable in: launching usb.app
+[4271] launch: /mnt/diska/apps/usb/usb.app udisk
+[4606] sync send=1 reply=1
+[5031] ready after 474 ms res=1
+[5040] emulator found
+[5048] Jellix launcher 1.6 build Dec  9 2026 11:04:52
+[5056] root /mnt/card
+[5064] zapps /mnt/card/zapps_CD3676_xy_emu_nor_card
+[5071] stock emulator /mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/emulator.app
+[5080] settings lang=ru theme=Jellix thumb=1 tile_fav=1 tile_rec=1 tile_cont=1 sort=asc fav_first=0 hide_ext=1 verbose=1
+[5088] themes=6 systems=8 favorites=0 recent=7 tiles=10 apps=5 fonts=1
+[5099] sys gba exts=gba dir=/mnt/card/game/gba app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libg1+.so
+[5112] sys gb exts=gb,gbc,gb1 dir=/mnt/card/game/gb app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=jellix/cores/gb.so -> 
+[5131] sys nes exts=nes dir=/mnt/card/game/nes app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=jellix/cores/nes.so -> 
+[5143] sys sfc exts=sfc,smc dir=/mnt/card/game/sfc app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsfc+.so
+[5157] sys md exts=md,smd,gen dir=/mnt/card/game/md app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libm1+.so
+[5170] sys cp1 exts=cp1 dir=/mnt/card/game/cp1 app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libsg1+.so
+[5186] sys ps exts=ps dir=/mnt/card/game/ps app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=stock -> /mnt/card/libp1.so
+[5205] sys chip8 exts=ch8,c8 dir=/mnt/card/game/chip8 app=/mnt/card/zapps_CD3676_xy_emu_nor_card/emulator/ lib=jellix/cores/chip8.so -> 
+[5225] backlight 2 -> 0
+[5238] volume 3 -> -1
+[5253] cpu profile 2 (27..27) rc=0
+[5273] raw keys 1 rc=1
+[5283] main_disk (0=none 2=card) 2
+[5428] redraw 136 ms
+[5440] msg 1005
+[5886] key val=0x80 type=0x20000000
+[5903] screensaver 0 min -> 0
+[5911] auto standby 0 min -> 0
+[5984] key val=0x80 type=0x4000000
+[6025] redraw 33 ms
+[6593] key val=0x80 type=0x20000000
+[6983] key val=0x80 type=0x4000000
+[7024] redraw 33 ms
+[7923] usb watch: card readable 0
+[9309] msg 2015
+[9662] msg 1012
+[9669] usb cable out (MSG_USB_B_OUT=1012)
+[9683] usb: MSG_USB_B_OUT received; requesting usb.app exit
+[12733] usb: no foreground callback after 3s; retrying MSG_APP_QUIT once
