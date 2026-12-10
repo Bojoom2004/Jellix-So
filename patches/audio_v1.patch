@@ -1,0 +1,63 @@
+--- a/act/act_hal.c
++++ b/act/act_hal.c
+@@ -351,14 +351,41 @@
+ }
+ 
+ /* ---------- звук: см. act_audio.[ch] (T37). Команды прошивки 0x4d414f00+N, НЕ константы sound.h ---------- */
++/* --- audio diag patch v1: логгер вместо NULL + снятие mute + лог DAC --- */
++static int ada_volume_get_raw(unsigned int *out);   /* определение ниже по файлу */
++
++static void au_log_line(const char *s) {
++    FILE *f = fopen(ACT_LOG_FILE, "a");
++    if (!f) return;
++    fprintf(f, "%s\n", s);
++    fclose(f);
++}
++static int ada_unmute(void) {
++    FILE *f = fopen("/dev/ada", "r+");
++    int fd, rc;
++    if (!f) return -1;
++    fd = fileno(f);
++    if (fd < 0) { fclose(f); return -1; }
++    rc = ioctl(fd, DACIO_SET_MUTE, 0);
++    fclose(f);
++    return rc;
++}
+ int act_hal_audio_open(act_hal *h, int rate, int channels) {
+     int rc;
+     if (!h || rate <= 0 || channels != 2) return -1;
+-    rc = act_audio_start(&h->au, NULL);
+-    if (rc != 0) { act_audio_stop(&h->au, NULL); return -1; }
++    rc = act_audio_start(&h->au, au_log_line);
++    if (rc != 0) { act_audio_stop(&h->au, au_log_line); return -1; }
+     h->audio_rate = (uint32_t)rate;
+     h->audio_phase = 0;
+     h->audio_fill = 0;
++    {
++        char t[96]; unsigned int raw = 0;
++        int um = ada_unmute();
++        int gr = ada_volume_get_raw(&raw);
++        sprintf(t, "audio: unmute rc=%d, vol_raw rc=%d val=%u", um, gr, raw);
++        au_log_line(t);
++        if (gr == 0 && raw == 0) { act_vol_set(h, 6); au_log_line("audio: vol was 0 -> set 6/10"); }
++    }
+     return 0;
+ }
+ size_t act_hal_audio_submit(act_hal *h, const int16_t *stereo, size_t frames) {
+--- a/act/act_audio.c
++++ b/act/act_audio.c
+@@ -58,6 +58,14 @@
+         a->lib = dlopen("/mnt/sdisk/libsound.so", 1);
+         sprintf(t, "audio: dlopen(\"/mnt/sdisk/libsound.so\",1) -> 0x%x", (unsigned int)(unsigned long)a->lib); L(log, t);
+     }
++    if (a->lib == NULL) {
++        a->lib = dlopen("/mnt/card/libsound.so", 1);
++        sprintf(t, "audio: dlopen(\"/mnt/card/libsound.so\",1) -> 0x%x", (unsigned int)(unsigned long)a->lib); L(log, t);
++    }
++    if (a->lib == NULL) {
++        a->lib = dlopen("/mnt/card/jellix/libsound.so", 1);
++        sprintf(t, "audio: dlopen(\"/mnt/card/jellix/libsound.so\",1) -> 0x%x", (unsigned int)(unsigned long)a->lib); L(log, t);
++    }
+     L(log, "audio: about to audiout_open (21,4)");
+     a->ao = act_ao_open();
+     sprintf(t, "audio: audiout_open -> 0x%x", (unsigned int)(unsigned long)a->ao); L(log, t);
