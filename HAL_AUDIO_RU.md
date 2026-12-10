@@ -1,169 +1,233 @@
-# X350 / ATS3603 — аудиотракт HAL
+# HAL_AUDIO_RU — аудиотракт X350 по исходникам Jellix
 
-> Статус: **ограниченный разбор по доступным материалам архива**. Запрошенные исходники HAL/launcher в загруженном `исходник HaL.zip` не обнаружены. Поэтому документ отделяет подтверждённые сведения из вложенных исследовательских материалов от гипотез; он **не выдаёт их за анализ отсутствующего C-кода**.
+Источник: `source.zip` → `source/act/act_audio.h`, `act_audio.c`, `audio_tone_test.c`, `act_hal.c`, `jlxe_main.c`.
+Пометки: **[СТАТИКА-ИСТОЧНИК]** — прямо из исходного кода; **[ГИПОТЕЗА]** — не проверено на консоли.
 
-## 1. Проверка архива и доступность исходников
+## 0. Две важные поправки
 
-Архив и все вложенные ZIP просмотрены на глубину до 3 уровней. Вложенных архивов глубже первого уровня не обнаружено. Искались точные пути и совпадения по имени:
+1. **Команды аудиотракта — не команды из SDK `sound.h`.** [СТАТИКА-ИСТОЧНИК] Прошивка использует пространство `0x4D414F00+N` («MAO»+N), а не `0x414F00+N`. Прямая пометка в `act_hal.c:353`: «Команды прошивки 0x4d414f00+N, НЕ константы sound.h». Старый вариант `jx_audio.c` с `AO_CMD_INIT=0x414F00` неверен.
+2. **`/dev/ada` — штатный интерфейс DAC, а не выдуманный путь.** [СТАТИКА-ИСТОЧНИК] `act_hal.c:170` включает `<ada.h>`; используются `DACIO_GET_VOLUME`, `DACIO_SET_VOLUME`, `DACIO_SET_MUTE`, диапазон аппаратной громкости 0..31. Ошибка `unavailable` означает, что `fopen("/dev/ada","r+")` вернул NULL в момент вызова. Наличие интерфейса в SDK не гарантирует, что устройство доступно в каждом окружении.
 
-| Файл | Результат |
-|---|---|
-| `source/act/act_audio.c` | **не найден** |
-| `source/act/act_audio.h` | **не найден** |
-| `source/act/audio_tone_test.c` | **не найден** |
-| `source/act/jlxe_main.c` | **не найден** |
-| `T40_tool/sdk/ActSDK-master/psp_rel/include/sound.h` | **не найден** |
+## 1. Команды, структура и формат PCM
 
-В архиве присутствуют вложенные отчёты `X350_STAGE4_AUDIO_RESEARCH.zip`, `X350_STAGE5_FRAMEBUFFER_AUDIO_RESEARCH.zip`, `X350_STAGE7_AUDIO_DATA_ABI.zip`. Их текстовые аудио-документы использованы как вторичные материалы. Бинарные `.so`, `.app`, дампы и посторонние большие файлы не читались. Поиск тех же пяти файлов в текущей ветке репозитория также не дал результатов.
+| шаг/поле | значение | файл:строка |
+|---|---|---|
+| `AO_X_INIT` | `0x4D414F01` | `act_audio.h:9` |
+| `AO_X_PLAY` | `0x4D414F02` | `act_audio.h:10` |
+| `AO_X_PAUSE` | `0x4D414F03` | `act_audio.h:11` |
+| `AO_X_P32` | `0x4D414F32`, аргумент `0x200` (512) | `act_audio.h:12` / `act_audio.c:76` |
+| `AO_X_P33` | `0x4D414F33`, аргумент `8` | `act_audio.h:13` / `act_audio.c:78` |
+| `AO_X_QUERY` | `0x4D414F45`, аргумент — `&int` | `act_audio.h:14` / `act_audio.c:93` |
+| символы API | `audiout_open/cmd/data/close` через `__asm__`, из `libsound.so` | `act_audio.c:44–47` |
+| загрузка библиотеки | `dlopen("libsound.so",1)`, fallback `/mnt/sdisk/libsound.so` | `act_audio.c:56–62` |
+| INIT argument | `int p[3] = {2, 44100, 0}` — каналы, частота, 0 | `act_audio.c:73` |
+| descriptor | `int d[9]`, 36 байт (`0x24`) | `act_audio.c:100` |
+| `d[0]` / `+0x00` | указатель на левый буфер | `act_audio.c:106` |
+| `d[1]` / `+0x04` | указатель на правый буфер | `act_audio.c:107` |
+| `d[2..5]` / `+0x08..+0x17` | нули, не используются вызывающим кодом | `act_audio.c:104` |
+| `d[6]` / `+0x18` | `2` — число каналов | `act_audio.c:108`; `audio_tone_test.c:107` |
+| `d[7]` / `+0x1C` | число frames на канал; в тесте 2113 | `act_audio.c:109`; `audio_tone_test.c:19–20` |
+| `d[8]` / `+0x20` | `0` | `act_audio.c:110` |
+| PCM sample format | `int32`: знаковое расширение S16, без `<<8` | `act_audio.h:22`; `audio_tone_test.c:104` |
+| длительность блока | 2113 / 44100 ≈ 47,9 мс; 21 блок ≈ 1 с | `audio_tone_test.c:19–20` |
+| DAC volume | `/dev/ada`, `DACIO_SET_VOLUME`, диапазон 0..31 | `act_hal.c:404–416` |
+| UI scale | UI 0..10 ↔ DAC 0..31: `(raw*10+15)/31` при преобразовании обратно | `act_hal.c:402, 420` |
 
-**Ограничение ссылок на строки:** исходные C-файлы отсутствуют, поэтому честно указать для них номера строк невозможно. Ниже указаны доступные файл и раздел источника; подменять это выдуманными line numbers нельзя.
+[СТАТИКА-ИСТОЧНИК] Descriptor состоит из девяти 32-битных слов. В частности, `+0x20=0`, а не 8. PCM sample преобразуется в `int32` знаковым расширением S16, без сдвига `<<8`. Эти два пункта исправляют прежние ошибочные выводы.
 
-## 2. Установленный публичный API
+## 2. Последовательность от открытия до первого звука
 
-[СТАТИКА-ИСТОЧНИК] В архивном документе `X350_STAGE5_FRAMEBUFFER_AUDIO_RESEARCH.zip / ATS3603_research/AUDIO_SDK_SYSCALL_ABI_RU.md`, разделы 1–3, зафиксированы объявления:
+[СТАТИКА-ИСТОЧНИК] Последовательность из `act_audio.c:56–88`:
+
+```text
+dlopen("libsound.so", 1)
+  └─ если NULL: dlopen("/mnt/sdisk/libsound.so", 1)
+audiout_open()                         → handle
+audiout_cmd(handle, AO_X_INIT, p)      → p={2, 44100, 0}
+audiout_cmd(handle, AO_X_P32, 0x200)
+audiout_cmd(handle, AO_X_P33, 8)
+audiout_cmd(handle, AO_X_PLAY, 0)
+audiout_data(handle, d[9])             → далее блоки PCM
+audiout_close(handle)
+dlclose(lib)
+```
+
+[СТАТИКА-ИСТОЧНИК] Ненулевой код возврата на этапе INIT/P32/P33/PLAY приводит к закрытию ресурсов и возврату кода ошибки, соответствующего этапу (3/4/5/6). Открытие handle при неудаче возвращает код 2.
+
+## 3. Частота, буфер и режим
+
+[СТАТИКА-ИСТОЧНИК] Инициализатор `act_audio_start()` задаёт стерео (`2`) и фиксированную частоту `44100` в `act_audio.c:73`. Размер параметра P32 равен `0x200` (512), P33 равен 8. Descriptor сообщает число frames на канал; тестовый блок содержит 2113 frames.
+
+[ГИПОТЕЗА] P32=512 и P33=8 могут задавать внутренние параметры буферизации/периодов, но точная семантика по названиям и использованию в caller не доказана. Не следует трактовать 512 как размер пользовательского PCM-блока: тест передаёт 2113 frames.
+
+**AO_CMD_MODE здесь не используется.** В этом HAL-варианте вместо SDK-команды MODE используются `AO_X_P32` и `AO_X_P33`; подменять их на `AO_CMD_MODE=0x414F05` нельзя.
+
+## 4. Launcher: частота ядра и ресемплер
+
+[СТАТИКА-ИСТОЧНИК] `act_hal_audio_open(h, rate, ...)` принимает частоту ядра, а `act_audio_start()` поднимает физический audiout на 44100; ресемплер получает отношение `44100/rate` (`act_hal.c:368–371`).
+
+[ГИПОТЕЗА] В предоставленном описании исходников не подтверждено, что `jlxe_main.c` берёт частоту именно из `info()->audio_rate` и повторно вызывает `info()` после `load()`. Эти две детали требуют прямой проверки соответствующих участков `jlxe_main.c`; не считать их установленными только по факту наличия файла.
+
+## 5. Громкость и mute
+
+[СТАТИКА-ИСТОЧНИК] `act_vol_set()` делает `DACIO_SET_VOLUME` и проверяет значение чтением (`act_hal.c:404–416`). Сам по себе этот путь **не снимает mute**. `audio_tone_test.c:60` отдельно отправляет `DACIO_SET_MUTE, 0`; это снятие mute в тестовой программе.
+
+[СТАТИКА-ИСТОЧНИК] UI-шкала ограничивается диапазоном 0..10 (`act_hal.c:420`), аппаратный DAC использует 0..31. Лог `volume 3 -> -1` указывает, что отрицательное значение возникло до или вне показанного clamp; точное место нужно искать в launcher.
+
+## 6. Почему tone test может вернуть rc=0, но не быть слышимым
+
+Три кандидата:
+
+1. **Mute не снят в эмуляторе.** [СТАТИКА-ИСТОЧНИК] `act_hal_audio_open()` → `act_audio_start()` не снимает DAC mute; тест-тон делает `DACIO_SET_MUTE, 0` (`audio_tone_test.c:60`). [ГИПОТЕЗА] Если DAC остался в mute или громкость равна нулю, успешные коды команд не приведут к слышимому звуку. Это наиболее вероятный кандидат по представленному сравнению.
+2. **Частота рассинхронизирована.** [СТАТИКА-ИСТОЧНИК] Физический тракт стартует на 44100, а HAL принимает частоту ядра и использует отношение ресемплера `44100/rate` (`act_hal.c:368–371`). [ГИПОТЕЗА] Ошибка возможна, если фактическая частота потока не соответствует переданной частоте или коэффициенту.
+3. **Не загружена `libsound.so`.** [СТАТИКА-ИСТОЧНИК] `act_audio.c:56–62` использует основной путь `libsound.so` и fallback `/mnt/sdisk/libsound.so`. [ГИПОТЕЗА] Если оба пути не доступны на SD-окружении (где библиотека лежит, например, в `/mnt/card`), загрузка может завершиться неудачей. Путь `/mnt/card` в штатном fallback исходником не подтверждён.
+
+Нулевой `rc` у отдельной команды подтверждает только успешный возврат этой команды; он сам по себе не подтверждает слышимый сигнал на выходе DAC.
+
+## 7. Диагностика на консоли
+
+Один прогон `audio_tone_test.app`; лог: `/mnt/card/jellix/audio_tone_test.log`. Проверить:
+
+- `DACIO_GET_VOLUME rc=? value=?`: `rc=-1` — устройство не открылось/не ответило.
+- `audio: dlopen(...) -> 0x?`: нулевой handle — библиотека не загружена.
+- `cmd INIT/P32/P33/PLAY -> ?`: каждый код должен быть 0.
+- `planar block=0 samples_per_channel=2113 rc=0`: первый data-блок принят.
+
+[ГИПОТЕЗА] Если все API-вызовы успешны, а звука нет, проверить mute, уровень DAC, физический усилитель/маршрут вывода и фактическую частоту.
+
+## 8. Готовая инициализация и подача PCM на C
+
+Ниже — вариант по командам X350 HAL, а не по SDK-константам из `sound.h`. Он предполагает 32-битную целевую ABI, как в исходном descriptor `int d[9]`.
 
 ```c
-void *audiout_open(void);
-int audiout_cmd(void *handle, ao_cmd_t cmd, unsigned long arg);
-void audiout_close(void *handle);
+#include <stdint.h>
+#include <stdlib.h>
+#include <dlfcn.h>
+
+/* Команды X350: 0x4D414F00+N, символы из libsound.so. */
+#define AO_X_INIT  0x4D414F01u
+#define AO_X_PLAY  0x4D414F02u
+#define AO_X_PAUSE 0x4D414F03u
+#define AO_X_P32   0x4D414F32u
+#define AO_X_P33   0x4D414F33u
+
+extern void *audiout_open(void);
+extern int   audiout_cmd(void *h, unsigned int cmd, unsigned long arg);
+extern int   audiout_data(void *h, void *desc);
+extern void  audiout_close(void *h);
 
 typedef struct {
-    int channels;
-    int sample_rate;
-} audiout_init_t;
-```
+    void *lib;
+    void *ao;
+    int started;
+    int32_t *L;
+    int32_t *R;
+    int capacity;
+} jx_audio;
 
-Команды: `AO_CMD_INIT=0x414F00`, `PLAY=0x414F01`, `STOP=0x414F02`, `PAUSE=0x414F03`, `RESUME=0x414F04`, `MODE=0x414F05`, `SET_DEBUG=0x414F06`, `SET_VOLUME=0x414F07`, `GET_VOLUME=0x414F08`, далее PCM-команды `0x414F09..0x414F0C`.
-
-[СТАТИКА-ИСТОЧНИК] syscall ABI: open `0x150004`, cmd `0x150005`, data `0x150006`, close `0x150007`; номер помещается в `$v1`, аргументы идут в `$a0..$a3`. Это согласуется с указанными в задании фактами.
-
-## 3. Последовательность от открытия до звука
-
-| Шаг | Значение | Источник / статус |
-|---|---|---|
-| Открытие | `audiout_open()` → handle; syscall `0x150004` | [СТАТИКА-ИСТОЧНИК] `AUDIO_SDK_SYSCALL_ABI_RU.md`, §§1–2 |
-| Инициализация | `audiout_cmd(handle, AO_CMD_INIT, (unsigned long)&init)`; `init={channels,sample_rate}` | [СТАТИКА-ИСТОЧНИК] там же, §1 |
-| Выбор выхода | `AO_CMD_MODE` (`0x414F05`), enum режимов I²S/SPDIF/HDMI/CHIP | [СТАТИКА-ИСТОЧНИК] там же, §1; **какой режим выбирает launcher — не установлен** |
-| Запуск | `AO_CMD_PLAY` (`0x414F01`) | [СТАТИКА-ИСТОЧНИК] команда объявлена; факт вызова и его место в порядке не подтверждены |
-| Передача PCM | syscall `0x150006`, descriptor с адресами каналов и параметрами | [СТАТИКА-ИСТОЧНИК] `AUDIO_DATA_CALLER_ABI_RU.md`, разделы «Подтверждённое» и «Что видно» |
-| Закрытие | `audiout_close(handle)`; syscall `0x150007` | [СТАТИКА-ИСТОЧНИК] `AUDIO_SDK_SYSCALL_ABI_RU.md`, §2 |
-
-[ГИПОТЕЗА] Практический кандидат на минимальный жизненный цикл: OPEN → INIT → MODE → PLAY → DATA. Это **не подтверждённый порядок из `act_audio.c` или `jlxe_main.c`**. Вызовы STOP/PAUSE/RESUME и дополнительные PCM-команды могут менять последовательность. Без исходников нельзя объявить этот порядок фактическим.
-
-## 4. Descriptor `audiout_data`
-
-[СТАТИКА-ИСТОЧНИК] `X350_STAGE7_AUDIO_DATA_ABI.zip / AUDIO_DATA_CALLER_ABI_RU.md`, раздел «Что видно в блоке данных»:
-
-| Поле | Наблюдаемое значение / смысл | Источник / статус |
-|---|---|---|
-| `+0x00` | указатель на первый planar output buffer | [СТАТИКА-ИСТОЧНИК] Stage 7, «Что видно» |
-| `+0x04` | указатель на второй planar output buffer | [СТАТИКА-ИСТОЧНИК] Stage 7, «Что видно» |
-| `+0x08..+0x17` | семантика не восстановлена | [СТАТИКА-ИСТОЧНИК] Stage 7, «Чего пока не установлено» |
-| `+0x18` | значение копируется из `input_ctx+0x08`; вероятная sample rate | [СТАТИКА-ИСТОЧНИК] запись подтверждена; [ГИПОТЕЗА] трактовка как частоты |
-| `+0x1C` | счётчик обработанных пар sample / вероятно frames | [СТАТИКА-ИСТОЧНИК] счётчик цикла наблюдаем; [ГИПОТЕЗА] единица «frames» |
-| `+0x20` | константа `8`; назначение не подписано | [СТАТИКА-ИСТОЧНИК] значение; семантика неизвестна |
-
-[СТАТИКА-ИСТОЧНИК] Размер descriptor — как минимум `0x24` байта. Входные 16-битные samples загружаются как signed halfword, сдвигаются влево на 8 и записываются как 32-битные слова в два раздельных буфера. В найденном caller ABI `audiout_data(fd, data_block)`: `$a0` — fd из поля объекта `+0x18`, `$a1` — descriptor по `object+0x50`.
-
-[ГИПОТЕЗА] Два указателя — два канала/плоскости стереопотока. Это соответствует наблюдаемой обработке пары каналов, но полное описание структуры отсутствует.
-
-## 5. MODE, частота и размер буфера
-
-[СТАТИКА-ИСТОЧНИК] В доступном описании SDK перечислены режимы вывода: I²S stereo, I²S 5.1 (3-wire/TDM), SPDIF, HDMI и chip sigma-delta; enum имеет диапазон `I2S_2=1 ... CHIP=6` (значения приведены в задании пользователя, заголовок в архиве отсутствует).
-
-[СТАТИКА-ИСТОЧНИК] `audiout_init_t` принимает `channels` и `sample_rate`. [НЕ УСТАНОВЛЕНО] Ни допустимый список частот, ни фактически используемая частота, ни размер выходного буфера, ни максимальное число frames на один вызов в доступных текстовых материалах не определены. Поле `+0x18` само по себе не доказывает диапазон частот. Значение `+0x20=8` не является достаточным основанием объявлять размер блока равным 8 байтам.
-
-## 6. `jlxe_main.c` и `audio_tone_test.c`
-
-| Вопрос | Вывод |
-|---|---|
-| Берёт ли `jlxe_main.c` частоту из `info()->audio_rate`? | **Не установить:** файл отсутствует. |
-| Перечитывает ли `info()` после `load()`? | **Не установить:** файл отсутствует. |
-| Почему tone test возвращает `rc=0`, но звука нет? | **Не установить по коду:** `audio_tone_test.c` отсутствует. |
-| Что можно сказать по ABI? | [СТАТИКА-ИСТОЧНИК] Нулевой код возврата команды сам по себе не доказывает, что PCM frames реально переданы и выведены. Отдельно существуют PLAY и DATA; для DATA нужен корректный descriptor и буферы. |
-
-[ГИПОТЕЗА] Возможные причины тишины при успешном возврате: тест выполняет только INIT/команду, но не запускает PLAY; не отправляет DATA; отправляет нулевое число frames; использует неверный MODE или sample rate; передаёт некорректные planar buffers. Это список проверок, а не установленная причина конкретного tone test.
-
-## 7. Громкость: не использовать `/dev/ada`
-
-[СТАТИКА-ИСТОЧНИК] `X350_STAGE4_AUDIO_RESEARCH.zip / AUDIO_ABI_RU.md`, §§2–4 и `AUDIO_COMMANDS.csv`: штатный X350 audio service открывает `libsound.so`, вызывает `mmm_ao_open()`, затем `mmm_ao_cmd()`. Для громкости подтверждён FourCC `0x4D414F22` (`MAO"`) с 8-байтовым payload:
-
-```c
-struct x350_ao_volume {
-    int32_t hw_vol;
-    int32_t sw_gain;
-};
-```
-
-Для mute подтверждён FourCC `0x4D414F34` (`MAO4`) со скалярным параметром. Документ не указывает `/dev/ada`; следовательно, обращение лаунчера к `/dev/ada` не подтверждено и не должно считаться штатным интерфейсом.
-
-Важно не смешивать уровни: `AO_CMD_SET_VOLUME=0x414F07` — команда публичного ActSDK audiout API; `0x4D414F22` — приватная команда `mmm_ao_cmd` из системного `libsound.so`. Это разные command namespaces. Payload `AO_CMD_SET_VOLUME` в доступных материалах не установлен. Для X350 system-service путь известна пара `hw_vol/sw_gain`, но значения должны браться из штатной таблицы/профиля, а не подбираться произвольно.
-
-## 8. Безопасная заготовка инициализации
-
-Ниже — минимальная заготовка для SDK API. Она не реализует воспроизведение PCM и не утверждает, что launcher использует именно этот MODE. Перед использованием нужно подтвердить по исходнику целевой сборки: соглашение об ошибках `audiout_cmd`, способ передачи MODE и требуемый enum для конкретной платы.
-
-```c
-#include <stddef.h>
-#include "sound.h"
-
-struct x350_audio {
-    void *handle;
-};
-
-int x350_audio_init(struct x350_audio *audio,
-                    int channels,
-                    int sample_rate,
-                    ao_mode_t output_mode)
+/* 0 = успех; ненулевое значение = этап ошибки. */
+int jx_audio_open(jx_audio *a)
 {
-    audiout_init_t init;
-    void *handle;
-    int rc;
+    int p[3];
 
-    if (audio == NULL || channels <= 0 || sample_rate <= 0)
+    if (!a)
+        return 1;
+    a->lib = dlopen("libsound.so", 1);
+    if (!a->lib)
+        a->lib = dlopen("/mnt/sdisk/libsound.so", 1);
+    if (!a->lib)
+        return 1;
+
+    a->ao = audiout_open();
+    if (!a->ao) {
+        dlclose(a->lib);
+        a->lib = NULL;
+        return 2;
+    }
+
+    p[0] = 2;
+    p[1] = 44100;
+    p[2] = 0;
+    if (audiout_cmd(a->ao, AO_X_INIT, (unsigned long)p))
+        goto fail_init;
+    if (audiout_cmd(a->ao, AO_X_P32, 0x200ul))
+        goto fail_p32;
+    if (audiout_cmd(a->ao, AO_X_P33, 8ul))
+        goto fail_p33;
+    if (audiout_cmd(a->ao, AO_X_PLAY, 0ul))
+        goto fail_play;
+
+    a->started = 1;
+    return 0;
+
+fail_play:
+    audiout_close(a->ao);
+    a->ao = NULL;
+    dlclose(a->lib);
+    a->lib = NULL;
+    return 6;
+fail_p33:
+    audiout_close(a->ao);
+    a->ao = NULL;
+    dlclose(a->lib);
+    a->lib = NULL;
+    return 5;
+fail_p32:
+    audiout_close(a->ao);
+    a->ao = NULL;
+    dlclose(a->lib);
+    a->lib = NULL;
+    return 4;
+fail_init:
+    audiout_close(a->ao);
+    a->ao = NULL;
+    dlclose(a->lib);
+    a->lib = NULL;
+    return 3;
+}
+
+/* stereo interleaved S16 -> planar signed-extended int32. */
+int jx_audio_submit(jx_audio *a, const int16_t *stereo, int frames)
+{
+    int d[9];
+    int i;
+
+    if (!a || !a->ao || !stereo || frames <= 0 ||
+        frames > a->capacity || !a->L || !a->R)
         return -1;
 
-    audio->handle = NULL;
-    init.channels = channels;
-    init.sample_rate = sample_rate;
-
-    handle = audiout_open();
-    if (handle == NULL)
-        return -2;
-
-    rc = audiout_cmd(handle, AO_CMD_INIT,
-                     (unsigned long)(uintptr_t)&init);
-    if (rc != 0) {
-        audiout_close(handle);
-        return rc;
+    for (i = 0; i < frames; ++i) {
+        a->L[i] = (int32_t)stereo[2 * i];
+        a->R[i] = (int32_t)stereo[2 * i + 1];
     }
 
-    /* MODE передаётся как значение enum; подтвердить по act_audio.c. */
-    rc = audiout_cmd(handle, AO_CMD_MODE,
-                     (unsigned long)output_mode);
-    if (rc != 0) {
-        audiout_close(handle);
-        return rc;
-    }
+    for (i = 0; i < 9; ++i)
+        d[i] = 0;
+    d[0] = (int)(uintptr_t)a->L;
+    d[1] = (int)(uintptr_t)a->R;
+    d[6] = 2;
+    d[7] = frames;
+    d[8] = 0;
 
-    audio->handle = handle;
-    return 0;
+    return audiout_data(a->ao, d);
 }
 
-void x350_audio_close(struct x350_audio *audio)
+void jx_audio_close(jx_audio *a)
 {
-    if (audio != NULL && audio->handle != NULL) {
-        audiout_close(audio->handle);
-        audio->handle = NULL;
-    }
+    if (!a)
+        return;
+    if (a->ao)
+        audiout_close(a->ao);
+    if (a->lib)
+        dlclose(a->lib);
+    a->ao = NULL;
+    a->lib = NULL;
+    a->started = 0;
 }
 ```
 
-Добавить `#include <stdint.h>` для `uintptr_t`, если он не включён в `sound.h`. Эта функция намеренно не вызывает PLAY и не отправляет DATA: корректная структура descriptor и его поля частично неизвестны. Она также не задаёт громкость.
+Перед вызовом `jx_audio_submit()` вызывающий код должен выделить `L` и `R` как минимум на `capacity` элементов каждый и задать `capacity`. В этой заготовке не добавлены DAC mute/volume операции: это отдельный интерфейс `/dev/ada`, не команда `audiout_cmd`.
 
-## 9. Что нужно для окончательного подтверждения
+## 9. Не проверено на консоли
 
-Нужен архив/каталог, в котором реально присутствуют перечисленные пять исходников. После их получения можно будет установить точный call order, значения полей `+0x08..+0x17`, фактический MODE и частоты, поведение `info()/load()`, причину тишины и точные номера строк. До этого любые более конкретные ответы были бы догадками.
-
----
-**Проверка объёма:** документ подготовлен как текстовый отчёт; сборка и прошивка не выполнялись.
+Слышимость на реальном X350; точная семантика P32/P33; поведение QUERY; поток при частотах, отличных от 44100; доступность `/dev/ada` и `libsound.so` в конкретном SD-окружении; причина отрицательного volume в launcher. Сборка и прошивка не выполнялись.
