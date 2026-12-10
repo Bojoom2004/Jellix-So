@@ -272,6 +272,20 @@ static void probe_one(const probe_item *it)
     if (loadrc != 0) goto finish;
     loaded = 1;
 
+    log_step(it->name, "post-load info begin"); progress(it->name, "post-load info");
+    a = act_hal_now_ms(); info = api->info(); b = act_hal_now_ms();
+    if (info) {
+        char s[192];
+        rate = info->audio_rate;
+        snprintf(s, sizeof s,
+                 "post-load info | fps=%u | audio_rate=%u | max=%ux%u",
+                 (unsigned)info->fps, (unsigned)info->audio_rate,
+                 (unsigned)info->max_w, (unsigned)info->max_h);
+        report_line(s);
+    } else {
+        log_step(it->name, "post-load info FAILED/null");
+    }
+
     log_step(it->name, "run_frame x120 begin"); progress(it->name, "120 frames");
     a = act_hal_now_ms();
     for (i = 0; i < FRAMES; ++i) api->run_frame(0);
@@ -288,11 +302,16 @@ static void probe_one(const probe_item *it)
     log_step(it->name, "audio begin"); progress(it->name, "audio");
     {
         int16_t *audio_buf = (int16_t *)malloc(32768u * 2u * sizeof(int16_t));
-        a = act_hal_now_ms();
-        if (audio_buf) { pairs = api->audio(audio_buf, 32768u); free(audio_buf); }
-        b = act_hal_now_ms(); t.audio_ms = elapsed(a, b);
+        if (audio_buf) {
+            a = act_hal_now_ms();
+            pairs = api->audio(audio_buf, 32768u);
+            b = act_hal_now_ms(); t.audio_ms = elapsed(a, b);
+            free(audio_buf);
+            log_step(it->name, "audio complete");
+        } else {
+            log_step(it->name, "audio buffer malloc FAILED");
+        }
     }
-    log_step(it->name, "audio complete");
 
     log_step(it->name, "state_size begin"); progress(it->name, "state");
     a = act_hal_now_ms(); state_n = api->state_size ? api->state_size() : 0; b = act_hal_now_ms();
@@ -373,6 +392,7 @@ int main(int argc, const char *argv[])
 
     { FILE *f = fopen(REPORT_FILE, "wb"); if (f) {
         fputs("Jellix core probe report\n", f);
+        fputs("fps: скорость ядра по 120 run_frame без video present и масштабирования\n", f);
         fputs("name | dlopen rc | dlsym rc | info ms | init rc | load rc | fps | video | audio_rate | pairs/frame | state rc | arena bytes | stage times ms\n", f);
         fclose(f);
     } }
