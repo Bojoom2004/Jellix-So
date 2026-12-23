@@ -1,0 +1,109 @@
+000000df 4! @
+00000222 P$! 
+000002c6 D%!(@
+000002e3 $!  
+0000037e P$! 
+000003bb '! @
+000003e6 d$!(@
+0000058a d&!(
+0000065f <*xQ
+00000773 <*00
+0000091a (9!8@
+00000967 $!( 
+000009ee F&!8 
+00000b2e P$! 
+00000b4f $!  
+00000b63 <!( 
+00000b6e F&!8
+00000bfe d%!(
+00000c17 <! @
+00000c4a 0%! 
+00000ce2 $'!(@
+00000d63 %!  
+00000f1b '! @
+00000f63 $!(@
+000010df $!8@
+0000110e d$!(
+0000113e $'!(
+0000115e d&!(
+000012da p$! 
+000012ea @P! 
+00001326 @T!  
+00001373 $!8@
+00001463 '! @
+00001848 set_default_date_time
+00001860 check_date_time
+000018e8 process_start
+000018f8 __start
+00001900 /dev/rtc
+0000190d %s--%d: open %s failed!
+00001928 init.c
+00001930 DRM_TIME_OFF
+00001941 %s--%d: RTC_GET_DRM_DATE_TIME failed!
+00001969 %s--%d: RTC_SET_DRM_DATE_TIME failed!
+00001990 TIME
+00001999 %s---%d: date format error!
+000019b8 assert failed in file %s at line %d
+000019e0 DATE
+000019e9 %s---%d: get config error!
+00001a08 ERROR(errno=)-%s,%d,%s--- ioctl rtc RTC_RESET fail
+00001a3c vram.ko
+00001a44 set_fwinfo
+00001a50 get_fwinfo
+00001a5c set_ddr_param4vdd
+00001a70 set_clktrees
+00001a81 %s---%d--- pm src %d 
+00001a98 do_dvfs_mdfyclks_enable
+00001ab0 do_dvfs_uview_enable
+00001ac8 /dev/vram
+00001ad5 %s---%d--- mknod fail 
+00001af0 fs.ko
+00001af9 %s---%d--- insmod fs.ko fail 
+00001b19 %s---%d--- ioctl fail 
+00001b34 /dev/flasha
+00001b40 /mnt/diska
+00001b50 /dev/mtpdrm
+00001b5c /dev/tunnel
+00001b68 /mnt/diska/sys
+00001b78 apconfig.so
+00001b84 open apconfig.so fail!
+00001b9c /mnt/sdisk/amtp.ko
+00001bb0 UPGRADE_FLAG
+00001bc1 %s---%d--- check_config_bin error, reset all config
+00001bfc get config CFG_ENV!
+00001c14 manager.app
+00001c21 %s---%d--- get drm_tim_off config fail, reset drm time now
+00001c60 ERROR(errno=)-%s,%d,%s--- open rtc fail
+00001c8c reset drm time failure!!!
+00001ca9 %s---%d---  check_system_vram fail    
+00001cd5 %s---%d---  init main  fail    
+00001cf8 libmdrm.so
+00001d04 amtp_wmdrmpd_command
+00001d1c  dlsym amtp_cmd error %d
+00001d38 amtp_cmd error %d
+00001d4c /mnt/sdisk/HDSFrame.hds
+00001d64 Clear HDS region error %d
+00001d81 %s---%d--- insmod vram.ko fail 
+00001da4 malloc fail!
+00001db5 %s---%d--- open /dev/vram fail 
+00001dd8  dlopen libmdrm error %d
+00001df5 %s---%d--- mount fail rc %x
+00001e15 %s---%d--- mkdir fail 
+00001e30 ostasksw_debug_cfg
+00001e44 libc_fs.so
+00001e50 libc_fs.so open error
+00001e68 error! %s,%d:
+00001e7d (pid==%d)
+00001e94 error! %s,%d:
+00001ead errno=%d
+00001eb8 error! %s,%d:
+00001f35 .shstrtab
+00001f3f .init
+00001f45 .text
+00001f4b .fini
+00001f51 .ctors
+00001f58 .dtors
+00001f5f .data
+00001f65 .bss
+00001f6a .reginfo
+00001f73 .mdebug.abi32
