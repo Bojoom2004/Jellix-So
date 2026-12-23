@@ -1,0 +1,72 @@
+6000012f %!0@
+60000163 <00D
+60000284 D%d$
+600003a2 R&!(@
+600004f3 $! `
+6000079a 1&!0
+600007a8 x%D&
+60000873 &!(@
+600008a2 RP40
+600008e3 <$0$
+60000bf5 %d%!0@
+60000c85 0W$$
+60000d0b <\'j%
+60000ded #(%!0@
+60000f77 '!(@
+60000ff7 <d'(%
+60001187 $! @
+600011b7 '! @
+60001231 #C$P&
+600012cf <00$
+600012e3 <,0D
+60001505 0d%!(
+60001519 0F%! 
+6000152a $&!(
+6000162b %!(@
+60001687 '!0@
+60001937 <x'p$! 
+6000194a @P! 
+60001986 @T!  
+600019d3 $!8@
+60001ac3 '! @
+60001b21 '$%D$E%
+60001bd5 'd$D$E$
+60002223 0!H$
+60002279 ")%#H(
+6000237c _start_watchdog
+6000238f `_scaleup_pm_freq
+600023a4 _manager_child_exit_cb
+600023bc _suspend_launcher
+600023d0 _get_sys_configs
+60002433 `process_start
+60002444 __start
+6000244c /mnt/diska/apps/manager.app
+60002468 /mnt/diska/apps/msg_serv.app
+60002488 /mnt/diska/apps/config.app
+600024a4 /mnt/diska/apps/launcher/launcher.app
+600024cc /dev/wd
+600024d4 ERROR(errno=%d)-pid:%d-%s,%d,%s--- Error: open watchdog device
+60002518 manager_main.c
+60002528 /mnt/diska/lib/applib.so
+60002544  manager process: enter message receive loop...
+60002578 argv[%d]=%s
+60002588 /mnt/diska/apps/m_engine.app
+600025a8 /mnt/diska/apps/fmengine.app
+600025c8 ERROR(errno=%d)-pid:%d-%s,%d,%s--- call sys_pm_set_clk_domain failed!
+60002610 non_exist.app
+60002620 ERROR(errno=%d)-pid:%d-%s,%d,%s--- 
+60002648  resume
+60002650 ERROR(errno=%d)-pid:%d-%s,%d,%s--- set %s to background failed!
+60002694 apconfig.so
+600026a0 WATCHDOG_TIME
+600026b0 music_mutex_apps
+600026c4 radio_mutex_apps
+600026d8 ERROR(errno=%d)-pid:%d-%s,%d,%s--- load apconfig failed.
+60002714 PATH=/mnt/remotedisk/:/mnt/diska/apps/:/mnt/sdisk/
+60002777 `libc_fs.so
+60002784 libc_fs.so open error
+6000279c error! %s,%d:
+600027b1 (pid==%d)
+600027c8 error! %s,%d:
+600027e1 errno=%d
+600027ec error! %s,%d:
